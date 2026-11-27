@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>競輪｜有識者ピックアップ（公開用）</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.75rem; }
+    </style>
+    <style>
+      :root {
+        --bg: #f4f3ef;
+        --surface: #ffffff;
+        --surface-2: #eceae3;
+        --ink: #1d1f24;
+        --ink-2: #454a53;
+        --muted: #6d727c;
+        --line: #d9d5ca;
+        --line-strong: #b9b3a2;
+        --accent: #b3271e;
+        --accent-ink: #8f1d16;
+        --kakure-bg: #fbe9e7;
+        --kakure-ink: #9c1f16;
+        --kakure-line: #e5a49e;
+        --megumare-bg: #e7edf4;
+        --megumare-ink: #2c4d6e;
+        --megumare-line: #a9bfd4;
+        --warn-bg: #fdf3d8;
+        --warn-ink: #6d5310;
+        --warn-line: #dfc26a;
+        --ok-bg: #e9f2e4;
+        --ok-ink: #3c5a2a;
+        --err-bg: #fbe9e7;
+        --err-ink: #8f1d16;
+        --shadow: 0 1px 2px rgba(29,31,36,.06), 0 4px 14px rgba(29,31,36,.05);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #131519;
+          --surface: #1d2026;
+          --surface-2: #262a31;
+          --ink: #eceef1;
+          --ink-2: #c3c8d0;
+          --muted: #98a0ab;
+          --line: #343943;
+          --line-strong: #4a505c;
+          --accent: #e0574d;
+          --accent-ink: #f08379;
+          --kakure-bg: #3d2320;
+          --kakure-ink: #f5a49c;
+          --kakure-line: #7a423c;
+          --megumare-bg: #22303f;
+          --megumare-ink: #a9c6e2;
+          --megumare-line: #47617d;
+          --warn-bg: #3a341c;
+          --warn-ink: #ecd28a;
+          --warn-line: #7a6a35;
+          --ok-bg: #27331f;
+          --ok-ink: #b7d69e;
+          --err-bg: #3d2320;
+          --err-ink: #f5a49c;
+          --shadow: 0 1px 2px rgba(0,0,0,.3), 0 4px 14px rgba(0,0,0,.25);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px 56px; }
+
+      /* ---------- header ---------- */
+      header.top { padding: 28px 0 4px; }
+      .title-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+      h1 {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+        font-size: clamp(24px, 5.4vw, 36px);
+        font-weight: 900;
+        letter-spacing: .02em;
+        margin: 0;
+        line-height: 1.25;
+      }
+      .title-row .live-dot {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-size: 12px; font-weight: 700; color: var(--accent-ink);
+        border: 1px solid var(--kakure-line); background: var(--kakure-bg);
+        padding: 3px 10px; border-radius: 999px; white-space: nowrap;
+      }
+      .live-dot::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+      .lead { color: var(--ink-2); margin: 12px 0 0; max-width: 46em; }
+      .lead strong { color: var(--ink); }
+
+      .defbox {
+        margin-top: 18px; background: var(--surface); border: 1px solid var(--line);
+        border-top: 3px solid var(--accent); border-radius: 6px; padding: 16px 18px;
+        box-shadow: var(--shadow);
+      }
+      .defbox h2 { font-size: 13px; margin: 0 0 8px; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+      .formula {
+        font-size: 16px; font-weight: 700; margin: 0 0 10px;
+        font-variant-numeric: tabular-nums;
+      }
+      .formula .op { color: var(--muted); font-weight: 500; padding: 0 2px; }
+      .flag-legend { display: grid; gap: 8px; margin: 0; }
+      @media (min-width: 640px) { .flag-legend { grid-template-columns: 1fr 1fr; } }
+      .flag-legend > div {
+        border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px;
+        font-size: 13.5px; color: var(--ink-2);
+      }
+      .flag-legend .lg-kakure { background: var(--kakure-bg); border-color: var(--kakure-line); }
+      .flag-legend .lg-megumare { background: var(--megumare-bg); border-color: var(--megumare-line); }
+      .defbox .note { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
+
+      /* ---------- banners ---------- */
+      .banner {
+        margin-top: 16px; border-radius: 6px; padding: 12px 16px;
+        font-size: 14px; display: none;
+      }
+      .banner.show { display: block; }
+      .banner.info { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid var(--line); }
+      .banner.warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid var(--warn-line); }
+      .banner.err  { background: var(--err-bg); color: var(--err-ink); border: 1px solid var(--kakure-line); }
+      .banner button {
+        margin-left: 10px; font: inherit; font-weight: 700; cursor: pointer;
+        background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong);
+        border-radius: 6px; padding: 4px 14px; min-height: 2.25rem;
+      }
+
+      /* ---------- controls ---------- */
+      .controls {
+        position: sticky; top: 0; z-index: 20;
+        background: var(--bg);
+        padding: 14px 0 10px; margin-top: 10px;
+        border-bottom: 1px solid var(--line);
+      }
+      .date-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+      .date-row label { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .06em; }
+      .date-row select {
+        font: inherit; font-weight: 700; color: var(--ink);
+        background: var(--surface); border: 1px solid var(--line-strong);
+        border-radius: 6px; padding: 6px 10px; min-height: 2.75rem;
+      }
+      .navbtn {
+        font: inherit; font-weight: 700; cursor: pointer; color: var(--ink);
+        background: var(--surface); border: 1px solid var(--line-strong);
+        border-radius: 6px; padding: 6px 14px;
+      }
+      .navbtn:disabled { opacity: .38; cursor: default; }
+      .date-summary { font-size: 13px; color: var(--muted); margin-left: auto; font-variant-numeric: tabular-nums; }
+
+      .tabs { display: flex; gap: 8px; margin-top: 12px; }
+      .tab {
+        flex: 1; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer;
+        padding: 10px 12px; border-radius: 6px;
+        background: var(--surface); color: var(--ink-2); border: 1px solid var(--line-strong);
+      }
+      .tab .cnt { font-size: 12.5px; font-weight: 500; color: var(--muted); margin-left: 6px; font-variant-numeric: tabular-nums; }
+      .tab[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+      .tab[aria-selected="true"] .cnt { color: inherit; opacity: .75; }
+      @media (prefers-color-scheme: dark) {
+        .tab[aria-selected="true"] { background: var(--ink); color: #17191d; }
+      }
+      .venue-nav { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+      .venue-nav a {
+        font-size: 13px; font-weight: 700; color: var(--ink-2); text-decoration: none;
+        border: 1px solid var(--line); background: var(--surface);
+        padding: 8px 12px; border-radius: 999px; display: inline-flex; align-items: center; min-height: 2.25rem;
+      }
+      .venue-nav a:hover { border-color: var(--line-strong); }
+
+      /* ---------- status / states ---------- */
+      .statusline { font-size: 12.5px; color: var(--muted); margin: 14px 0 0; font-variant-numeric: tabular-nums; }
+      .state-box {
+        margin-top: 18px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 6px; padding: 22px 18px; text-align: center; color: var(--ink-2);
+      }
+      .state-box.err { border-color: var(--kakure-line); background: var(--err-bg); color: var(--err-ink); }
+      .state-box p { margin: 0 0 12px; }
+      .retry-btn {
+        font: inherit; font-weight: 700; cursor: pointer;
+        background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong);
+        border-radius: 6px; padding: 8px 22px;
+      }
+      .skeleton { margin-top: 18px; display: grid; gap: 12px; }
+      .skeleton div {
+        height: 92px; border-radius: 6px; border: 1px solid var(--line);
+        background: linear-gradient(100deg, var(--surface) 40%, var(--surface-2) 50%, var(--surface) 60%);
+        background-size: 200% 100%; animation: shimmer 1.3s infinite;
+      }
+      @keyframes shimmer { from { background-position: 120% 0; } to { background-position: -80% 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .skeleton div { animation: none; }
+        html { scroll-behavior: auto; }
+      }
+
+      /* ---------- venue / race ---------- */
+      .venue { margin-top: 30px; scroll-margin-top: 190px; }
+      .venue-head {
+        display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+        border-bottom: 2px solid var(--ink); padding-bottom: 6px;
+      }
+      .venue-head h3 {
+        font-family: "Noto Serif JP", serif; font-size: 22px; font-weight: 900; margin: 0;
+      }
+      .venue-head .meeting { font-size: 13.5px; font-weight: 700; color: var(--ink-2); }
+      .venue-head .meeting-note {
+        font-size: 12px; font-weight: 700; color: var(--accent-ink);
+        border: 1px solid var(--kakure-line); background: var(--kakure-bg);
+        padding: 1px 9px; border-radius: 999px;
+      }
+      .venue-head .vcount { margin-left: auto; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+      .venue-notes {
+        margin-top: 10px; background: var(--warn-bg); border: 1px solid var(--warn-line);
+        color: var(--warn-ink); border-radius: 6px; padding: 10px 14px; font-size: 13.5px;
+      }
+      .venue-notes p { margin: 2px 0; }
+
+      .race {
+        margin-top: 14px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 6px; box-shadow: var(--shadow); overflow: hidden;
+      }
+      .race-head {
+        display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+        padding: 10px 14px; background: var(--surface-2); border-bottom: 1px solid var(--line);
+      }
+      .race-no {
+        font-size: 17px; font-weight: 900; font-variant-numeric: tabular-nums; letter-spacing: .02em;
+      }
+      .race-no small { font-size: 12px; font-weight: 700; color: var(--muted); }
+      .race-meta { font-size: 13px; color: var(--ink-2); font-weight: 500; font-variant-numeric: tabular-nums; }
+      .race-meta .sep { color: var(--line-strong); padding: 0 4px; }
+      .race-body { padding: 6px 14px 14px; }
+
+      /* rider rows */
+      .rider {
+        display: grid; grid-template-columns: auto 1fr auto; gap: 6px 12px;
+        padding: 11px 0; border-bottom: 1px dashed var(--line);
+        align-items: start;
+      }
+      .rider:last-child { border-bottom: none; }
+      .car {
+        width: 34px; height: 34px; border-radius: 5px; flex: none;
+        display: inline-flex; align-items: center; justify-content: center;
+        font-weight: 900; font-size: 16px; font-variant-numeric: tabular-nums;
+        border: 1.5px solid rgba(0,0,0,.35);
+      }
+      .car-1 { background: #ffffff; color: #111; }
+      .car-2 { background: #1c1c1e; color: #fff; }
+      .car-3 { background: #d43a2f; color: #fff; }
+      .car-4 { background: #2b5ea7; color: #fff; }
+      .car-5 { background: #f2c41c; color: #111; }
+      .car-6 { background: #2e8b47; color: #fff; }
+      .car-7 { background: #ef7d1a; color: #fff; }
+      .car-8 { background: #f2a7c3; color: #111; }
+      .car-9 { background: #7a4b9e; color: #fff; }
+      .car-null { background: var(--surface-2); color: var(--muted); border-color: var(--line-strong); font-size: 12px; }
+      .rider-main { min-width: 0; }
+      .rider-name { font-size: 16.5px; font-weight: 700; }
+      .rider-sub { font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+      .rider-sub .lbl { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; margin-right: 4px; }
+      .rider-memo { font-size: 13px; color: var(--ink-2); margin-top: 3px; }
+      .flagbox { text-align: right; }
+      .flag-badge {
+        display: inline-block; font-size: 12px; font-weight: 900; letter-spacing: .05em;
+        padding: 2px 9px; border-radius: 999px; border: 1px solid;
+        white-space: nowrap;
+      }
+      .flag-kakure { background: var(--kakure-bg); color: var(--kakure-ink); border-color: var(--kakure-line); }
+      .flag-megumare { background: var(--megumare-bg); color: var(--megumare-ink); border-color: var(--megumare-line); }
+      .flag-other { background: var(--surface-2); color: var(--ink-2); border-color: var(--line-strong); }
+      .flag-value {
+        display: block; font-size: 19px; font-weight: 900; margin-top: 3px;
+        font-variant-numeric: tabular-nums; line-height: 1.2;
+      }
+      .fv-kakure { color: var(--kakure-ink); }
+      .fv-megumare { color: var(--megumare-ink); }
+      .unknown { color: var(--muted); font-style: normal; }
+
+      .notracing { margin-top: 12px; border: 1px dashed var(--line-strong); border-radius: 6px; padding: 4px 14px 8px; background: var(--surface); }
+      .notracing h4 { font-size: 13px; letter-spacing: .06em; color: var(--muted); margin: 10px 0 2px; }
+
+      /* races view blocks */
+      .block { margin-top: 12px; }
+      .block > .blabel {
+        font-size: 12px; font-weight: 900; letter-spacing: .08em; color: var(--muted); margin-bottom: 4px;
+      }
+      .block p { margin: 0; font-size: 14px; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; }
+      .block.line p { font-size: 13.5px; color: var(--ink-2); }
+      .basis { font-size: 12.5px; color: var(--muted); margin-top: 1px; }
+      .caution-box {
+        margin-top: 12px; background: var(--warn-bg); border: 1.5px solid var(--warn-line);
+        border-radius: 6px; padding: 10px 14px; color: var(--warn-ink);
+      }
+      .caution-box .blabel { font-size: 12px; font-weight: 900; letter-spacing: .08em; margin-bottom: 4px; }
+      .caution-box p { margin: 2px 0; font-size: 14px; font-weight: 500; }
+      .caution-box p b { font-weight: 900; }
+      .result-box {
+        margin-top: 12px; background: var(--ok-bg); border: 1px solid var(--line);
+        border-radius: 6px; padding: 10px 14px;
+      }
+      .result-box .blabel { font-size: 12px; font-weight: 900; letter-spacing: .08em; color: var(--ok-ink); margin-bottom: 4px; }
+      .result-box p { margin: 0; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+      .entrants { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 6px; margin-top: 4px; }
+      .entrant {
+        display: flex; align-items: center; gap: 8px;
+        border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px;
+        font-size: 13.5px; background: var(--surface);
+      }
+      .entrant .car { width: 26px; height: 26px; font-size: 13px; border-radius: 4px; }
+      .entrant .ename { font-weight: 500; min-width: 0; overflow-wrap: anywhere; }
+      .entrant .pts { margin-left: auto; color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .entrant.flagged { border-color: var(--line-strong); font-weight: 700; }
+      .entrant .fdot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+      .fdot-kakure { background: var(--accent); }
+      .fdot-megumare { background: #4a7196; }
+
+      .global-notes { margin-top: 22px; display: grid; gap: 12px; }
+      .gnote { border-radius: 6px; padding: 12px 16px; font-size: 13.5px; }
+      .gnote h4 { margin: 0 0 6px; font-size: 13px; letter-spacing: .07em; }
+      .gnote ul { margin: 0; padding-left: 1.2em; }
+      .gnote li { margin: 3px 0; }
+      .gnote.notices { background: var(--surface); border: 1px solid var(--line-strong); }
+      .gnote.unconfirmed { background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--warn-ink); }
+
+      footer.bottom {
+        margin-top: 44px; border-top: 1px solid var(--line); padding-top: 16px;
+        font-size: 12.5px; color: var(--muted); display: grid; gap: 4px;
+        font-variant-numeric: tabular-nums;
+      }
+      footer.bottom a { color: var(--ink-2); }
+      .hidden { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div class="title-row">
+          <h1>競輪｜有識者ピックアップ</h1>
+          <span class="live-dot">開くたびに最新データを取得</span>
+        </div>
+        <p class="lead">
+          有識者が<strong>前日の上がりタイム</strong>を分析し、着順だけでは見えない好調・恵まれを拾ったフラグです。
+          着順の割に上がりタイムが速かった選手は「隠れ好調」、着順の割に上がりタイムが伴わなかった選手は「恵まれ」として示します。
+          バンク特性×決まり手で選ぶ別の運用ピックアップとは<strong>別物</strong>で、こちらは上がりタイム分析だけに基づきます。
+        </p>
+        <div class="defbox">
+          <h2>フラグ値（flagValue）の定義</h2>
+          <p class="formula">フラグ値<span class="op">=</span>前日の着順<span class="op">−</span>上がりタイム順位</p>
+          <div class="flag-legend">
+            <div class="lg-kakure"><span class="flag-badge flag-kakure">隠れ好調</span>　<strong>+2以上</strong> ― 着順より上がり順位が大きく上。結果以上に走れている選手。</div>
+            <div class="lg-megumare"><span class="flag-badge flag-megumare">恵まれ</span>　<strong>−2以下</strong> ― 着順より上がり順位が大きく下。展開に恵まれた可能性があり、過信は禁物。</div>
+          </div>
+          <p class="note">「恵まれ」は弱さの印ではありません。展開の助けがあったという観察であり、翌日の評価を下げる材料とは限りません。空欄の項目は「未確認」と表示し、推測では補いません。</p>
+        </div>
+      </header>
+
+      <div id="banner" class="banner" role="status"></div>
+
+      <div class="controls">
+        <div class="date-row">
+          <label for="dateSelect">開催日</label>
+          <button type="button" class="navbtn" id="prevDate" aria-label="前の日へ">← 前日</button>
+          <select id="dateSelect" aria-label="日付を選択"></select>
+          <button type="button" class="navbtn" id="nextDate" aria-label="次の日へ">翌日 →</button>
+          <span class="date-summary" id="dateSummary"></span>
+        </div>
+        <div class="tabs" role="tablist" aria-label="ビュー切替">
+          <button type="button" class="tab" id="tabRiders" role="tab" aria-selected="true">注目選手<span class="cnt" id="cntRiders"></span></button>
+          <button type="button" class="tab" id="tabRaces" role="tab" aria-selected="false">狙えるレース<span class="cnt" id="cntRaces"></span></button>
+        </div>
+        <nav class="venue-nav" id="venueNav" aria-label="開催場へ移動"></nav>
+      </div>
+
+      <p class="statusline" id="statusLine"></p>
+
+      <main>
+        <section id="viewRiders" role="tabpanel" aria-label="注目選手"></section>
+        <section id="viewRaces" role="tabpanel" aria-label="狙えるレース" class="hidden"></section>
+      </main>
+
+      <footer class="bottom">
+        <div id="footUpdated">データ最終更新：読み込み中…</div>
+        <div id="footGenerated"></div>
+        <div>データ置き場：<a href="https://yashimo12.github.io/keirin-expert-pickup/manifest.json" target="_blank" rel="noopener">GitHub Pages（keirin-expert-pickup）</a> ― ページを開いた時点で最新の公開データを取得して表示します。データが更新されても、このページを作り直す必要はありません。</div>
+      </footer>
+    </div>
+
+<script>
+"use strict";
+/* ============================================================
+   データ置き場のベースURL（差し替えはこの1か所だけ）
+   ============================================================ */
+var DATA_BASE_URL = "https://yashimo12.github.io/keirin-expert-pickup/";
+
+/* ---------- 小物 ---------- */
+function $(id) { return document.getElementById(id); }
+function esc(s) {
+  if (s === null || s === undefined) return "";
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+function isSet(v) { return v !== null && v !== undefined && v !== ""; }
+function valOrUnknown(v, suffix) {
+  if (!isSet(v)) return '<span class="unknown">未確認</span>';
+  return esc(v) + (suffix || "");
+}
+function fmtFlagValue(v) {
+  if (!isSet(v) || typeof v !== "number") return '<span class="unknown">未確認</span>';
+  var s = (Math.round(v * 10) / 10).toString();
+  if (s.indexOf(".") >= 0) s = s.replace(/\.0$/, "");
+  return (v > 0 ? "+" : v < 0 ? "−" : "") + (v < 0 ? s.replace("-", "") : s);
+}
+function fmtPoints(v) {
+  if (!isSet(v) || typeof v !== "number") return "未確認";
+  return (Math.round(v * 100) / 100).toString();
+}
+function fmtDateJP(dateStr) {
+  if (!dateStr) return "";
+  try {
+    var d = new Date(dateStr + "T12:00:00+09:00");
+    var f = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "long", day: "numeric", weekday: "short" });
+    return f.format(d);
+  } catch (e) { return dateStr; }
+}
+function fmtDateTimeJP(iso) {
+  if (!iso) return "";
+  try {
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return iso;
+    var f = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+    return f.format(d) + "（JST）";
+  } catch (e) { return iso; }
+}
+function todayJST() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+}
+function carChip(carNo, extraClass) {
+  if (!isSet(carNo)) return '<span class="car car-null ' + (extraClass || "") + '">－</span>';
+  var n = Number(carNo);
+  var cls = (n >= 1 && n <= 9) ? "car-" + n : "car-null";
+  return '<span class="car ' + cls + " " + (extraClass || "") + '">' + esc(carNo) + "</span>";
+}
+function flagBadge(r) {
+  var t = r && r.flagType;
+  var cls = t === "kakure" ? "flag-kakure" : t === "megumare" ? "flag-megumare" : "flag-other";
+  var label = isSet(r && r.flagLabel) ? r.flagLabel : (t === "kakure" ? "隠れ好調" : t === "megumare" ? "恵まれ" : "フラグ");
+  return '<span class="flag-badge ' + cls + '">' + esc(label) + "</span>";
+}
+function flagValueHtml(r) {
+  var t = r && r.flagType;
+  var cls = t === "kakure" ? "fv-kakure" : t === "megumare" ? "fv-megumare" : "";
+  return '<span class="flag-value ' + cls + '">' + fmtFlagValue(r && r.flagValue) + "</span>";
+}
+
+/* ---------- 状態 ---------- */
+var state = {
+  manifest: null,
+  entries: [],          // 日付の降順
+  currentDate: null,
+  riders: null, races: null,
+  ridersErr: null, racesErr: null,
+  loading: false,
+  gen: 0,
+  controller: null,
+  activeTab: "riders"
+};
+
+/* ---------- fetch ---------- */
+function fetchJSON(url, signal) {
+  return fetch(url, { signal: signal, cache: "no-store" }).then(function (res) {
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.text();
+  }).then(function (text) {
+    try { return JSON.parse(text); }
+    catch (e) { throw new Error("JSONの解析に失敗しました"); }
+  });
+}
+function validateDoc(doc, expectType) {
+  if (!doc || typeof doc !== "object") throw new Error("データ形式が不正です");
+  if (!Array.isArray(doc.venues)) throw new Error("必須フィールド（venues）がありません");
+  if (doc.dataType && doc.dataType !== expectType) throw new Error("データ種別が一致しません（" + doc.dataType + "）");
+  return doc;
+}
+
+/* ---------- バナー ---------- */
+function showBanner(kind, html) {
+  var b = $("banner");
+  b.className = "banner show " + kind;
+  b.innerHTML = html;
+}
+function hideBanner() { var b = $("banner"); b.className = "banner"; b.innerHTML = ""; }
+
+/* ---------- manifest ---------- */
+function loadManifest() {
+  $("viewRiders").innerHTML = '<div class="skeleton" aria-label="読み込み中"><div></div><div></div><div></div></div>';
+  $("viewRaces").innerHTML = "";
+  fetchJSON(DATA_BASE_URL + "manifest.json").then(function (m) {
+    if (!m || !Array.isArray(m.entries) || m.entries.length === 0 || !isSet(m.latest)) {
+      throw new Error("manifest の形式が不正です");
+    }
+    state.manifest = m;
+    state.entries = m.entries.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+    $("footUpdated").textContent = "データ最終更新：" + (isSet(m.updatedAt) ? fmtDateTimeJP(m.updatedAt) : "未確認");
+    buildDateSelector();
+    pickInitialDate();
+  }).catch(function (err) {
+    hideBanner();
+    $("viewRiders").innerHTML =
+      '<div class="state-box err"><p>データ一覧（manifest.json）の取得に失敗しました。通信環境を確認して、もう一度お試しください。</p>' +
+      '<button type="button" class="retry-btn" id="retryManifest">再読み込み</button></div>';
+    $("retryManifest").addEventListener("click", loadManifest);
+  });
+}
+
+function buildDateSelector() {
+  var sel = $("dateSelect");
+  sel.innerHTML = state.entries.map(function (e) {
+    return '<option value="' + esc(e.date) + '">' + esc(fmtDateJP(e.date)) + "</option>";
+  }).join("");
+  sel.onchange = function () { selectDate(sel.value, true); };
+  $("prevDate").onclick = function () { stepDate(1); };
+  $("nextDate").onclick = function () { stepDate(-1); };
+}
+function entryFor(date) {
+  for (var i = 0; i < state.entries.length; i++) if (state.entries[i].date === date) return state.entries[i];
+  return null;
+}
+function stepDate(dir) {
+  // entries は降順：前日 = index+1、翌日 = index-1
+  var idx = -1;
+  for (var i = 0; i < state.entries.length; i++) if (state.entries[i].date === state.currentDate) idx = i;
+  var next = idx + dir;
+  if (next < 0 || next >= state.entries.length) return;
+  selectDate(state.entries[next].date, true);
+}
+function updateNavButtons() {
+  var idx = -1;
+  for (var i = 0; i < state.entries.length; i++) if (state.entries[i].date === state.currentDate) idx = i;
+  $("prevDate").disabled = idx < 0 || idx >= state.entries.length - 1;
+  $("nextDate").disabled = idx <= 0;
+}
+
+function pickInitialDate() {
+  var requested = null;
+  try { requested = new URLSearchParams(window.location.search).get("date"); } catch (e) { requested = null; }
+  var today = todayJST();
+  var latest = state.manifest.latest;
+  var invalidRequested = false;
+
+  if (isSet(requested) && entryFor(requested)) {
+    selectDate(requested, false);
+  } else {
+    if (isSet(requested)) invalidRequested = true;
+    selectDate(latest, false);
+  }
+
+  if (invalidRequested) {
+    showBanner("warn",
+      "指定された日付（" + esc(requested) + "）のデータはありません。最新の公開日 " + esc(fmtDateJP(latest)) + " を表示しています。" +
+      '<button type="button" id="bannerGoLatest">最新日で表示中</button>');
+    var btn = $("bannerGoLatest");
+    if (btn) btn.disabled = true;
+  } else if (!entryFor(today)) {
+    showBanner("info", "本日（" + esc(fmtDateJP(today)) + "）のデータはまだ公開されていません。最新の公開日 " + esc(fmtDateJP(latest)) + " を表示しています。");
+  }
+}
+
+/* ---------- 日付選択と2ファイル並列取得 ---------- */
+function selectDate(date, updateUrl) {
+  if (!entryFor(date)) return;
+  state.currentDate = date;
+  $("dateSelect").value = date;
+  updateNavButtons();
+  if (updateUrl) {
+    try {
+      var url = new URL(window.location.href);
+      url.searchParams.set("date", date);
+      window.history.replaceState(null, "", url.toString());
+    } catch (e) { /* サンドボックス等でURL操作不可の場合は無視 */ }
+  }
+  loadDay(date);
+}
+
+function loadDay(date) {
+  var entry = entryFor(date);
+  if (!entry || !entry.files) return;
+  state.gen += 1;
+  var gen = state.gen;
+  if (state.controller) { try { state.controller.abort(); } catch (e) {} }
+  var controller = (typeof AbortController !== "undefined") ? new AbortController() : null;
+  state.controller = controller;
+  var signal = controller ? controller.signal : undefined;
+
+  state.riders = null; state.races = null;
+  state.ridersErr = null; state.racesErr = null;
+  state.loading = true;
+  $("dateSummary").textContent = fmtDateJP(date);
+  $("cntRiders").textContent = ""; $("cntRaces").textContent = "";
+  $("footGenerated").textContent = "";
+  renderLoading();
+  updateStatusLine();
+
+  var vq = isSet(entry.v) ? "?v=" + encodeURIComponent(entry.v) : "";
+  var ridersUrl = DATA_BASE_URL + entry.files.riders + vq;
+  var racesUrl = DATA_BASE_URL + entry.files.races + vq;
+
+  var pRiders = fetchJSON(ridersUrl, signal).then(function (doc) {
+    return validateDoc(doc, "keirin-pickup-riders");
+  }).then(function (doc) {
+    if (gen !== state.gen) return;
+    state.riders = doc; state.ridersErr = null;
+    renderRiders(); updateCounts(); updateStatusLine(); buildVenueNav();
+  }).catch(function (err) {
+    if (gen !== state.gen) return;
+    if (err && err.name === "AbortError") return;
+    state.ridersErr = err; renderRiders(); updateStatusLine();
+  });
+
+  var pRaces = fetchJSON(racesUrl, signal).then(function (doc) {
+    return validateDoc(doc, "keirin-pickup-races");
+  }).then(function (doc) {
+    if (gen !== state.gen) return;
+    state.races = doc; state.racesErr = null;
+    renderRaces(); updateCounts(); updateStatusLine(); buildVenueNav();
+  }).catch(function (err) {
+    if (gen !== state.gen) return;
+    if (err && err.name === "AbortError") return;
+    state.racesErr = err; renderRaces(); updateStatusLine();
+  });
+
+  Promise.all([pRiders.catch(function(){}), pRaces.catch(function(){})]).then(function () {
+    if (gen !== state.gen) return;
+    state.loading = false;
+    updateStatusLine();
+  });
+}
+
+function renderLoading() {
+  var sk = '<div class="skeleton" aria-label="読み込み中"><div></div><div></div><div></div></div>';
+  $("viewRiders").innerHTML = sk;
+  $("viewRaces").innerHTML = sk;
+}
+function updateStatusLine() {
+  var parts = [];
+  if (state.currentDate) parts.push(fmtDateJP(state.currentDate) + " のデータ");
+  if (state.loading) parts.push("読み込み中…");
+  else {
+    if (state.riders) parts.push("注目選手：取得済み");
+    else if (state.ridersErr) parts.push("注目選手：取得失敗");
+    if (state.races) parts.push("狙えるレース：取得済み");
+    else if (state.racesErr) parts.push("狙えるレース：取得失敗");
+  }
+  if (state.manifest && isSet(state.manifest.updatedAt)) parts.push("最終更新 " + fmtDateTimeJP(state.manifest.updatedAt));
+  $("statusLine").textContent = parts.join("　／　");
+
+  var gens = [];
+  if (state.riders && isSet(state.riders.generatedAt)) gens.push("注目選手データ生成：" + fmtDateTimeJP(state.riders.generatedAt));
+  if (state.races && isSet(state.races.generatedAt)) gens.push("狙えるレースデータ生成：" + fmtDateTimeJP(state.races.generatedAt));
+  $("footGenerated").textContent = gens.join("　／　");
+}
+function updateCounts() {
+  if (state.riders) {
+    var n = 0;
+    state.riders.venues.forEach(function (v) {
+      (v.races || []).forEach(function (r) { n += (r.riders || []).length; });
+      n += (v.notRacing || []).length;
+    });
+    $("cntRiders").textContent = n + "名";
+  }
+  if (state.races) {
+    var m = 0;
+    state.races.venues.forEach(function (v) { m += (v.races || []).length; });
+    $("cntRaces").textContent = m + "レース";
+  }
+}
+
+/* ---------- 開催場ナビ ---------- */
+function buildVenueNav() {
+  var doc = state.activeTab === "riders" ? state.riders : state.races;
+  var nav = $("venueNav");
+  if (!doc) { nav.innerHTML = ""; return; }
+  var prefix = state.activeTab === "riders" ? "vr-" : "vc-";
+  nav.innerHTML = doc.venues.map(function (v, i) {
+    return '<a href="#' + prefix + i + '">' + esc(v.venue || "未確認") + "</a>";
+  }).join("");
+}
+
+/* ---------- 注目選手ビュー ---------- */
+function riderRow(r, isNotRacing) {
+  var prev = "";
+  if (isSet(r.prevRaceNo) || isSet(r.prevFinish)) {
+    prev = '<span class="lbl">前日</span>' +
+      (isSet(r.prevRaceNo) ? esc(r.prevRaceNo) + "R" : "未確認") +
+      "・" + (isSet(r.prevFinish) ? esc(r.prevFinish) + "着" : "未確認");
+  } else {
+    prev = '<span class="lbl">前日</span><span class="unknown">未確認</span>';
+  }
+  var line = '<div class="rider-sub"><span class="lbl">ライン</span>' + valOrUnknown(r.lineInfo) + "</div>";
+  var memo = isSet(r.riderMemo) ? '<div class="rider-memo"><span class="lbl" style="color:var(--muted);font-size:12px;font-weight:700;margin-right:4px;">メモ</span>' + esc(r.riderMemo) + "</div>" : "";
+  return '<div class="rider">' +
+    carChip(isNotRacing ? null : r.carNo) +
+    '<div class="rider-main"><span class="rider-name">' + valOrUnknown(r.riderName) + "</span>" +
+    '<div class="rider-sub">' + prev + "</div>" + line + memo + "</div>" +
+    '<div class="flagbox">' + flagBadge(r) + flagValueHtml(r) + "</div>" +
+    "</div>";
+}
+
+function renderRiders() {
+  var el = $("viewRiders");
+  if (state.ridersErr && !state.riders) {
+    el.innerHTML = '<div class="state-box err"><p>注目選手リストの取得に失敗しました（' + esc(state.ridersErr.message || "通信エラー") + '）。狙えるレースの表示には影響しません。</p>' +
+      '<button type="button" class="retry-btn" id="retryRiders">注目選手を再取得</button></div>';
+    $("retryRiders").addEventListener("click", function () { loadDay(state.currentDate); });
+    return;
+  }
+  if (!state.riders) { el.innerHTML = '<div class="skeleton"><div></div><div></div></div>'; return; }
+  var doc = state.riders;
+  if (!doc.venues.length) { el.innerHTML = '<div class="state-box"><p>この日の注目選手データは空です。</p></div>'; return; }
+
+  var html = "";
+  doc.venues.forEach(function (v, vi) {
+    var raceCount = (v.races || []).length;
+    var riderCount = 0;
+    (v.races || []).forEach(function (r) { riderCount += (r.riders || []).length; });
+    html += '<section class="venue" id="vr-' + vi + '">';
+    html += '<div class="venue-head"><h3>' + valOrUnknown(v.venue) + '</h3>' +
+      (isSet(v.meeting) ? '<span class="meeting">' + esc(v.meeting) + "</span>" : "") +
+      '<span class="vcount">' + raceCount + "レース／フラグ" + riderCount + "名" +
+      ((v.notRacing || []).length ? "／出走なし" + v.notRacing.length + "名" : "") + "</span></div>";
+
+    if ((v.notes || []).length) {
+      html += '<div class="venue-notes">' + v.notes.map(function (n) { return "<p>" + esc(n) + "</p>"; }).join("") + "</div>";
+    }
+    (v.races || []).forEach(function (r) {
+      html += '<article class="race"><div class="race-head"><span class="race-no">' +
+        (isSet(r.raceNo) ? esc(r.raceNo) : "－") + '<small> R</small></span>' +
+        '<span class="race-meta">フラグ ' + (r.riders || []).length + '名</span></div><div class="race-body">';
+      if ((r.riders || []).length) {
+        html += r.riders.map(function (x) { return riderRow(x, false); }).join("");
+      } else {
+        html += '<p style="color:var(--muted);margin:10px 0 4px;">フラグ選手はいません。</p>';
+      }
+      html += "</div></article>";
+    });
+    if ((v.notRacing || []).length) {
+      html += '<div class="notracing"><h4>当日出走なし（前日フラグ選手）</h4>' +
+        v.notRacing.map(function (x) { return riderRow(x, true); }).join("") + "</div>";
+    }
+    html += "</section>";
+  });
+  el.innerHTML = html;
+}
+
+/* ---------- 狙えるレースビュー ---------- */
+function renderRaces() {
+  var el = $("viewRaces");
+  if (state.racesErr && !state.races) {
+    el.innerHTML = '<div class="state-box err"><p>狙えるレースまとめの取得に失敗しました（' + esc(state.racesErr.message || "通信エラー") + '）。注目選手の表示には影響しません。</p>' +
+      '<button type="button" class="retry-btn" id="retryRaces">狙えるレースを再取得</button></div>';
+    $("retryRaces").addEventListener("click", function () { loadDay(state.currentDate); });
+    return;
+  }
+  if (!state.races) { el.innerHTML = '<div class="skeleton"><div></div><div></div></div>'; return; }
+  var doc = state.races;
+  var html = "";
+
+  var globalNotes = "";
+  if ((doc.notices || []).length) {
+    globalNotes += '<div class="gnote notices"><h4>全体の注記</h4><ul>' +
+      doc.notices.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul></div>";
+  }
+  if ((doc.unconfirmed || []).length) {
+    globalNotes += '<div class="gnote unconfirmed"><h4>未確認事項</h4><ul>' +
+      doc.unconfirmed.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul></div>";
+  }
+  if (globalNotes) html += '<div class="global-notes">' + globalNotes + "</div>";
+
+  if (!doc.venues.length) {
+    html += '<div class="state-box"><p>この日の狙えるレースデータは空です。</p></div>';
+    el.innerHTML = html; return;
+  }
+
+  doc.venues.forEach(function (v, vi) {
+    html += '<section class="venue" id="vc-' + vi + '">';
+    html += '<div class="venue-head"><h3>' + valOrUnknown(v.venue) + '</h3>' +
+      (isSet(v.meeting) ? '<span class="meeting">' + esc(v.meeting) + "</span>" : "") +
+      (isSet(v.meetingNote) ? '<span class="meeting-note">' + esc(v.meetingNote) + "</span>" : "") +
+      '<span class="vcount">対象 ' + (v.races || []).length + 'レース</span></div>';
+
+    (v.races || []).forEach(function (r) {
+      var flaggedCars = {};
+      (r.flaggedRiders || []).forEach(function (f) { if (isSet(f.carNo)) flaggedCars[String(f.carNo)] = f; });
+
+      html += '<article class="race"><div class="race-head"><span class="race-no">' +
+        (isSet(r.raceNo) ? esc(r.raceNo) : "－") + '<small> R</small></span>' +
+        '<span class="race-meta">発走 ' + valOrUnknown(r.postTime) +
+        '<span class="sep">／</span>' + valOrUnknown(r.raceClass) + "</span></div>";
+      html += '<div class="race-body">';
+
+      /* フラグ選手 */
+      html += '<div class="block"><div class="blabel">フラグ選手</div>';
+      if ((r.flaggedRiders || []).length) {
+        html += r.flaggedRiders.map(function (f) {
+          var basis = isSet(f.basis) ? '<div class="basis">根拠：' + esc(f.basis) + "</div>" : '<div class="basis">根拠：<span class="unknown">未確認</span></div>';
+          return '<div class="rider">' + carChip(f.carNo) +
+            '<div class="rider-main"><span class="rider-name">' + valOrUnknown(f.riderName) + "</span>" + basis + "</div>" +
+            '<div class="flagbox">' + flagBadge(f) + flagValueHtml(f) + "</div></div>";
+        }).join("");
+      } else {
+        html += '<p style="color:var(--muted);">フラグ選手はいません。</p>';
+      }
+      html += "</div>";
+
+      /* ライン構成 */
+      html += '<div class="block line"><div class="blabel">ライン構成</div><p>' + valOrUnknown(r.lineInfo) + "</p></div>";
+
+      /* 全出走者 */
+      if ((r.entrants || []).length) {
+        html += '<div class="block"><div class="blabel">全出走者（競走得点）</div><div class="entrants">' +
+          r.entrants.map(function (e) {
+            var f = isSet(e.carNo) ? flaggedCars[String(e.carNo)] : null;
+            var dot = f ? '<span class="fdot ' + (f.flagType === "megumare" ? "fdot-megumare" : "fdot-kakure") + '"></span>' : "";
+            return '<div class="entrant' + (f ? " flagged" : "") + '">' + carChip(e.carNo) + dot +
+              '<span class="ename">' + valOrUnknown(e.riderName) + '</span>' +
+              '<span class="pts">' + fmtPoints(e.points) + "</span></div>";
+          }).join("") + "</div></div>";
+      }
+
+      /* 選ぶ理由 */
+      html += '<div class="block"><div class="blabel">選ぶ理由</div><p>' + valOrUnknown(r.reason) + "</p></div>";
+
+      /* 注意コメント */
+      if ((r.cautions || []).length) {
+        html += '<div class="caution-box"><div class="blabel">注意コメント</div>' +
+          r.cautions.map(function (c) {
+            return "<p><b>" + valOrUnknown(c.riderName) + "</b>：" + valOrUnknown(c.note) + "</p>";
+          }).join("") + "</div>";
+      }
+
+      /* 結果メモ・選手メモ */
+      if (isSet(r.resultNote)) {
+        html += '<div class="result-box"><div class="blabel">結果メモ</div><p>' + esc(r.resultNote) + "</p></div>";
+      }
+      if (isSet(r.riderMemoNote)) {
+        html += '<div class="block"><div class="blabel">選手メモ</div><p>' + esc(r.riderMemoNote) + "</p></div>";
+      }
+
+      html += "</div></article>";
+    });
+    html += "</section>";
+  });
+  el.innerHTML = html;
+}
+
+/* ---------- タブ ---------- */
+function setTab(which) {
+  state.activeTab = which;
+  $("tabRiders").setAttribute("aria-selected", which === "riders" ? "true" : "false");
+  $("tabRaces").setAttribute("aria-selected", which === "races" ? "true" : "false");
+  $("viewRiders").classList.toggle("hidden", which !== "riders");
+  $("viewRaces").classList.toggle("hidden", which !== "races");
+  buildVenueNav();
+}
+$("tabRiders").addEventListener("click", function () { setTab("riders"); });
+$("tabRaces").addEventListener("click", function () { setTab("races"); });
+
+/* ---------- 起動 ---------- */
+loadManifest();
+</script>
+  </body>
+</html>
