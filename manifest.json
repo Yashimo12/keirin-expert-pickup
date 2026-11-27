@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-27T11:27:00+09:00",
+  "latest": "2026-11-27",
+  "entries": [
+    {
+      "date": "2026-11-27",
+      "v": "202611271127",
+      "files": {
+        "riders": "data/2026/2026-11-27/keirin-pickup-20261127.json",
+        "races": "data/2026/2026-11-27/keirin-pickup-races-20261127.json"
+      }
+    }
+  ]
+}
