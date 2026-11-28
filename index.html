@@ -278,6 +278,7 @@
       }
       .flag-kakure { background: var(--kakure-bg); color: var(--kakure-ink); border-color: var(--kakure-line); }
       .flag-megumare { background: var(--megumare-bg); color: var(--megumare-ink); border-color: var(--megumare-line); }
+      .source-badge { background: #fef3c7; color: #92400e; border-color: #f59e0b; margin-left: 8px; }
       .flag-other { background: var(--surface-2); color: var(--ink-2); border-color: var(--line-strong); }
       .flag-value {
         display: block; font-size: 19px; font-weight: 900; margin-top: 3px;
@@ -374,6 +375,7 @@
           <button type="button" class="navbtn" id="prevDate" aria-label="前の日へ">← 前日</button>
           <select id="dateSelect" aria-label="日付を選択"></select>
           <button type="button" class="navbtn" id="nextDate" aria-label="次の日へ">翌日 →</button>
+          <span class="flag-badge source-badge" id="sourceBadge" hidden>マル生成（試作）</span>
           <span class="date-summary" id="dateSummary"></span>
         </div>
         <div class="tabs" role="tablist" aria-label="ビュー切替">
@@ -528,7 +530,8 @@ function loadManifest() {
 function buildDateSelector() {
   var sel = $("dateSelect");
   sel.innerHTML = state.entries.map(function (e) {
-    return '<option value="' + esc(e.date) + '">' + esc(fmtDateJP(e.date)) + "</option>";
+    var label = fmtDateJP(e.date) + (e.source === "maru" ? "（マル生成）" : "");
+    return '<option value="' + esc(e.date) + '">' + esc(label) + "</option>";
   }).join("");
   sel.onchange = function () { selectDate(sel.value, true); };
   $("prevDate").onclick = function () { stepDate(1); };
@@ -582,6 +585,8 @@ function pickInitialDate() {
 function selectDate(date, updateUrl) {
   if (!entryFor(date)) return;
   state.currentDate = date;
+  var sb = $("sourceBadge");
+  if (sb) sb.hidden = entryFor(date).source !== "maru";
   $("dateSelect").value = date;
   updateNavButtons();
   if (updateUrl) {
