@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T07:43:42+09:00",
+  "updatedAt": "2026-12-01T09:46:31+09:00",
   "latest": "2026-12-01",
   "entries": [
     {
@@ -38,8 +38,7 @@
     },
     {
       "date": "2026-12-01",
-      "v": "202612010743",
-      "source": "maru",
+      "v": "202612010946",
       "files": {
         "riders": "data/2026/2026-12-01/keirin-pickup-20261201.json",
         "races": "data/2026/2026-12-01/keirin-pickup-races-20261201.json"
