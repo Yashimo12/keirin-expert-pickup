@@ -1,11 +1,11 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T07:40:41+09:00",
+  "generatedAt": "2026-12-03T07:44:26+09:00",
   "dataType": "keirin-pickup-riders",
   "venues": [
     {
       "venue": "小田原",
-      "meeting": "F1 3日目",
+      "meeting": "F1・最終日",
       "races": [
         {
           "raceNo": 1,
@@ -18,8 +18,10 @@
               "flagValue": 2.5,
               "prevRaceNo": 2,
               "prevFinish": 4,
-              "lineInfo": "1土井→5加藤→7後藤／3深瀬→2亀谷／4平山／6細沼",
-              "riderMemo": null
+              "lineInfo": "［1−5−7］3番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 33.3
             }
           ]
         },
@@ -31,44 +33,52 @@
               "riderName": "久保光司",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 1,
               "prevFinish": 4,
-              "lineInfo": "1久保→4大川／5藤原→3鳥生／6篠崎／7尾崎→2樋口",
-              "riderMemo": null
+              "lineInfo": "［1−4］先行",
+              "riderMemo": null,
+              "winRate": 14.2,
+              "top3Rate": 23.8
             },
             {
               "carNo": 2,
               "riderName": "樋口瑛土",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
+              "flagValue": 2,
               "prevRaceNo": 1,
               "prevFinish": 3,
-              "lineInfo": "1久保→4大川／5藤原→3鳥生／6篠崎／7尾崎→2樋口",
-              "riderMemo": null
+              "lineInfo": "［7−2−6］番手",
+              "riderMemo": null,
+              "winRate": 5.0,
+              "top3Rate": 35.0
             },
             {
               "carNo": 3,
               "riderName": "鳥生知八",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
+              "flagValue": 3,
               "prevRaceNo": 1,
               "prevFinish": 6,
-              "lineInfo": "1久保→4大川／5藤原→3鳥生／6篠崎／7尾崎→2樋口",
-              "riderMemo": null
+              "lineInfo": "［5−3］番手",
+              "riderMemo": null,
+              "winRate": 5.5,
+              "top3Rate": 11.1
             },
             {
               "carNo": 5,
               "riderName": "藤原俊太郎",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -3.0,
+              "flagValue": -3,
               "prevRaceNo": 2,
               "prevFinish": 2,
-              "lineInfo": "1久保→4大川／5藤原→3鳥生／6篠崎／7尾崎→2樋口",
-              "riderMemo": null
+              "lineInfo": "［5−3］先行",
+              "riderMemo": null,
+              "winRate": 33.3,
+              "top3Rate": 46.6
             },
             {
               "carNo": 7,
@@ -78,8 +88,10 @@
               "flagValue": 3.5,
               "prevRaceNo": 3,
               "prevFinish": 7,
-              "lineInfo": "1久保→4大川／5藤原→3鳥生／6篠崎／7尾崎→2樋口",
-              "riderMemo": null
+              "lineInfo": "［7−2−6］先行",
+              "riderMemo": "要注意（勝率の高さは相手の格に注意）",
+              "winRate": 45.8,
+              "top3Rate": 58.3
             }
           ]
         },
@@ -91,33 +103,39 @@
               "riderName": "野口正則",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
+              "flagValue": 3,
               "prevRaceNo": 4,
               "prevFinish": 4,
-              "lineInfo": "3藤田／4表原→1阿部／7辻田→2成田→6佐々木／5野口",
-              "riderMemo": null
+              "lineInfo": "［7−5−3−4−1］番手",
+              "riderMemo": null,
+              "winRate": 19.0,
+              "top3Rate": 33.3
             },
             {
               "carNo": 6,
               "riderName": "佐々木健司",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 4.0,
+              "flagValue": 4,
               "prevRaceNo": 5,
               "prevFinish": 6,
-              "lineInfo": "3藤田／4表原→1阿部／7辻田→2成田→6佐々木／5野口",
-              "riderMemo": null
+              "lineInfo": "［2−6］番手",
+              "riderMemo": null,
+              "winRate": 4.1,
+              "top3Rate": 33.3
             },
             {
               "carNo": 7,
               "riderName": "辻田祥大",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -3.0,
+              "flagValue": -3,
               "prevRaceNo": 5,
               "prevFinish": 3,
-              "lineInfo": "3藤田／4表原→1阿部／7辻田→2成田→6佐々木／5野口",
-              "riderMemo": null
+              "lineInfo": "［7−5−3−4−1］先行",
+              "riderMemo": null,
+              "winRate": 28.5,
+              "top3Rate": 71.4
             }
           ]
         },
@@ -129,33 +147,39 @@
               "riderName": "坂本将太郎",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
+              "flagValue": 2,
               "prevRaceNo": 5,
               "prevFinish": 4,
-              "lineInfo": "1山田／2内藤→3坂本／4末廣→7原田／5峯口→6山田",
-              "riderMemo": null
+              "lineInfo": "［2−3］番手",
+              "riderMemo": null,
+              "winRate": 8.3,
+              "top3Rate": 50.0
             },
             {
               "carNo": 4,
               "riderName": "末廣快理",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 3,
               "prevFinish": 5,
-              "lineInfo": "1山田／2内藤→3坂本／4末廣→7原田／5峯口→6山田",
-              "riderMemo": null
+              "lineInfo": "［4−7］先行",
+              "riderMemo": null,
+              "winRate": 20.8,
+              "top3Rate": 58.3
             },
             {
               "carNo": 6,
               "riderName": "山田和巧",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 1,
               "prevFinish": 1,
-              "lineInfo": "1山田／2内藤→3坂本／4末廣→7原田／5峯口→6山田",
-              "riderMemo": null
+              "lineInfo": "［5−6］番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 33.3
             }
           ]
         },
@@ -167,22 +191,26 @@
               "riderName": "澤田義和",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
+              "flagValue": 3,
               "prevRaceNo": 9,
               "prevFinish": 7,
-              "lineInfo": "1格清→5白戸／3澤田／4熊崎→2飯嶋／6谷田",
-              "riderMemo": null
+              "lineInfo": "［1−5−3］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 42.8
             },
             {
               "carNo": 4,
               "riderName": "熊崎麻人",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
+              "flagValue": 3,
               "prevRaceNo": 7,
               "prevFinish": 7,
-              "lineInfo": "1格清→5白戸／3澤田／4熊崎→2飯嶋／6谷田",
-              "riderMemo": null
+              "lineInfo": "［4−2−6］先行",
+              "riderMemo": null,
+              "winRate": 5.0,
+              "top3Rate": 30.0
             }
           ]
         },
@@ -197,8 +225,10 @@
               "flagValue": -4.5,
               "prevRaceNo": 9,
               "prevFinish": 2,
-              "lineInfo": "1松田／2磯島→5成田／4梶原→3田中→6棚橋／7天田",
-              "riderMemo": null
+              "lineInfo": "［4−3−6］先行",
+              "riderMemo": null,
+              "winRate": 22.2,
+              "top3Rate": 50.0
             },
             {
               "carNo": 5,
@@ -208,8 +238,10 @@
               "flagValue": 2.5,
               "prevRaceNo": 11,
               "prevFinish": 4,
-              "lineInfo": "1松田／2磯島→5成田／4梶原→3田中→6棚橋／7天田",
-              "riderMemo": null
+              "lineInfo": "［2−5−7］番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 38.0
             }
           ]
         },
@@ -221,11 +253,13 @@
               "riderName": "立部楓真",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 7,
               "prevFinish": 1,
-              "lineInfo": "1寺沼→4鰐淵／3立部／5南→2坂口／6渡邉／7湊",
-              "riderMemo": null
+              "lineInfo": "［3−6−7］先行",
+              "riderMemo": null,
+              "winRate": 4.1,
+              "top3Rate": 37.5
             }
           ]
         },
@@ -240,19 +274,23 @@
               "flagValue": -2.5,
               "prevRaceNo": 5,
               "prevFinish": 2,
-              "lineInfo": "1半田→5本多／2池田／4中村→3鈴木／6吉川→7中山",
-              "riderMemo": null
+              "lineInfo": "［1−5］先行",
+              "riderMemo": null,
+              "winRate": 38.8,
+              "top3Rate": 66.6
             },
             {
               "carNo": 6,
               "riderName": "吉川敬介",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -3.0,
+              "flagValue": -3,
               "prevRaceNo": 4,
               "prevFinish": 1,
-              "lineInfo": "1半田→5本多／2池田／4中村→3鈴木／6吉川→7中山",
-              "riderMemo": null
+              "lineInfo": "［6−7−2］先行",
+              "riderMemo": null,
+              "winRate": 83.3,
+              "top3Rate": 94.4
             }
           ]
         },
@@ -264,11 +302,13 @@
               "riderName": "小松崎大地",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
+              "flagValue": 2,
               "prevRaceNo": 10,
               "prevFinish": 3,
-              "lineInfo": "2小松崎／3加藤→7小林／4筒井／5松本→1園田／6金子",
-              "riderMemo": null
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 23.8,
+              "top3Rate": 47.6
             },
             {
               "carNo": 3,
@@ -278,8 +318,10 @@
               "flagValue": -2.5,
               "prevRaceNo": 11,
               "prevFinish": 1,
-              "lineInfo": "2小松崎／3加藤→7小林／4筒井／5松本→1園田／6金子",
-              "riderMemo": null
+              "lineInfo": "［3−7−6］先行",
+              "riderMemo": null,
+              "winRate": 18.7,
+              "top3Rate": 56.2
             },
             {
               "carNo": 5,
@@ -289,862 +331,23 @@
               "flagValue": -2.5,
               "prevRaceNo": 10,
               "prevFinish": 2,
-              "lineInfo": "2小松崎／3加藤→7小林／4筒井／5松本→1園田／6金子",
-              "riderMemo": null
+              "lineInfo": "［5−1−4］先行",
+              "riderMemo": null,
+              "winRate": 26.3,
+              "top3Rate": 52.6
             },
             {
               "carNo": 7,
               "riderName": "小林泰正",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 12,
               "prevFinish": 1,
-              "lineInfo": "2小松崎／3加藤→7小林／4筒井／5松本→1園田／6金子",
-              "riderMemo": null
-            }
-          ]
-        }
-      ],
-      "notRacing": [],
-      "notes": []
-    },
-    {
-      "venue": "静岡",
-      "meeting": "F2 2日目",
-      "races": [
-        {
-          "raceNo": 1,
-          "riders": [
-            {
-              "carNo": 2,
-              "riderName": "関根崇人",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 4.0,
-              "prevRaceNo": 2,
-              "prevFinish": 6,
-              "lineInfo": "1布居→6黒木／2関根→5遠澤／4小塚／7山崎→3小林",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "小林和彦",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.5,
-              "prevRaceNo": 4,
-              "prevFinish": 5,
-              "lineInfo": "1布居→6黒木／2関根→5遠澤／4小塚／7山崎→3小林",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "小塚潤",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 2,
-              "prevFinish": 5,
-              "lineInfo": "1布居→6黒木／2関根→5遠澤／4小塚／7山崎→3小林",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "遠澤健二",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.5,
-              "prevRaceNo": 1,
-              "prevFinish": 6,
-              "lineInfo": "1布居→6黒木／2関根→5遠澤／4小塚／7山崎→3小林",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 2,
-          "riders": [
-            {
-              "carNo": 3,
-              "riderName": "小川辰徳",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.5,
-              "prevRaceNo": 4,
-              "prevFinish": 4,
-              "lineInfo": "1浦野／2中嶋→4中澤／3小川→6落合／5鈴木→7安坂",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "鈴木康平",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.5,
-              "prevRaceNo": 1,
-              "prevFinish": 7,
-              "lineInfo": "1浦野／2中嶋→4中澤／3小川→6落合／5鈴木→7安坂",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "安坂洋一",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 1,
-              "prevFinish": 4,
-              "lineInfo": "1浦野／2中嶋→4中澤／3小川→6落合／5鈴木→7安坂",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 3,
-          "riders": [
-            {
-              "carNo": 5,
-              "riderName": "桜井雄太",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.5,
-              "prevRaceNo": 3,
-              "prevFinish": 2,
-              "lineInfo": "4藤岡→1藤田／5桜井→2光岡／6山内／7齊藤→3吉田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "齊藤宏樹",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -4.0,
-              "prevRaceNo": 2,
-              "prevFinish": 2,
-              "lineInfo": "4藤岡→1藤田／5桜井→2光岡／6山内／7齊藤→3吉田",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 4,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "邊見斎",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.0,
-              "prevRaceNo": 4,
-              "prevFinish": 2,
-              "lineInfo": "2花田→7山田／3大中→6白崎／4藤野／5中野→1邊見",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "大中拓磨",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -5.0,
-              "prevRaceNo": 1,
-              "prevFinish": 2,
-              "lineInfo": "2花田→7山田／3大中→6白崎／4藤野／5中野→1邊見",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "藤野竜也",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -4.0,
-              "prevRaceNo": 2,
-              "prevFinish": 1,
-              "lineInfo": "2花田→7山田／3大中→6白崎／4藤野／5中野→1邊見",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "中野楚樂",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 4,
-              "prevFinish": 1,
-              "lineInfo": "2花田→7山田／3大中→6白崎／4藤野／5中野→1邊見",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "白崎芳典",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.5,
-              "prevRaceNo": 1,
-              "prevFinish": 1,
-              "lineInfo": "2花田→7山田／3大中→6白崎／4藤野／5中野→1邊見",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "山田圭二",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
-              "prevRaceNo": 3,
-              "prevFinish": 3,
-              "lineInfo": "2花田→7山田／3大中→6白崎／4藤野／5中野→1邊見",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 5,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "清水彩那",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.5,
-              "prevRaceNo": 6,
-              "prevFinish": 4,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "佐藤乃愛",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.5,
-              "prevRaceNo": 5,
-              "prevFinish": 5,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "川原未紀",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 6,
-              "prevFinish": 6,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "緒方詩央里",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -4.0,
-              "prevRaceNo": 6,
-              "prevFinish": 3,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "野口諭実可",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.5,
-              "prevRaceNo": 6,
-              "prevFinish": 2,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 6,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "松井優佳",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.0,
-              "prevRaceNo": 5,
-              "prevFinish": 3,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 2,
-              "riderName": "石井寛子",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.5,
-              "prevRaceNo": 6,
-              "prevFinish": 1,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "三宅玲奈",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.5,
-              "prevRaceNo": 6,
-              "prevFinish": 5,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 7,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "三浦稔希",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 5.5,
-              "prevRaceNo": 10,
-              "prevFinish": 7,
-              "lineInfo": "3西本→5奥出／4吉田→2根本／6長谷川→1三浦／7板橋",
-              "riderMemo": null
-            },
-            {
-              "carNo": 2,
-              "riderName": "根本雄紀",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 9,
-              "prevFinish": 5,
-              "lineInfo": "3西本→5奥出／4吉田→2根本／6長谷川→1三浦／7板橋",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "吉田夢希斗",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 10,
-              "prevFinish": 4,
-              "lineInfo": "3西本→5奥出／4吉田→2根本／6長谷川→1三浦／7板橋",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 8,
-          "riders": [
-            {
-              "carNo": 2,
-              "riderName": "柴田祐也",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 7,
-              "prevFinish": 6,
-              "lineInfo": "1望月／3神山→4齋藤／5夏目／6森川／7山田→2柴田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "神山尚",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
-              "prevRaceNo": 9,
-              "prevFinish": 7,
-              "lineInfo": "1望月／3神山→4齋藤／5夏目／6森川／7山田→2柴田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "齋藤昌弘",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.5,
-              "prevRaceNo": 8,
-              "prevFinish": 5,
-              "lineInfo": "1望月／3神山→4齋藤／5夏目／6森川／7山田→2柴田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "山田隼司",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.5,
-              "prevRaceNo": 10,
-              "prevFinish": 6,
-              "lineInfo": "1望月／3神山→4齋藤／5夏目／6森川／7山田→2柴田",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 9,
-          "riders": [
-            {
-              "carNo": 2,
-              "riderName": "原真司",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.0,
-              "prevRaceNo": 9,
-              "prevFinish": 1,
-              "lineInfo": "1片桐→4上原／3佐々木→7菅田／5出口→2原／6山口",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "佐々木吉徳",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.5,
-              "prevRaceNo": 10,
-              "prevFinish": 1,
-              "lineInfo": "1片桐→4上原／3佐々木→7菅田／5出口→2原／6山口",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "上原龍",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
-              "prevRaceNo": 11,
-              "prevFinish": 7,
-              "lineInfo": "1片桐→4上原／3佐々木→7菅田／5出口→2原／6山口",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "山口茂",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.0,
-              "prevRaceNo": 9,
-              "prevFinish": 3,
-              "lineInfo": "1片桐→4上原／3佐々木→7菅田／5出口→2原／6山口",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 10,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "磯島康祐",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 11,
-              "prevFinish": 4,
-              "lineInfo": "1磯島→4二藤／2矢島／5後藤→3吉川／6橋本／7田中",
-              "riderMemo": null
-            },
-            {
-              "carNo": 2,
-              "riderName": "矢島一弥",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.5,
-              "prevRaceNo": 10,
-              "prevFinish": 3,
-              "lineInfo": "1磯島→4二藤／2矢島／5後藤→3吉川／6橋本／7田中",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "二藤元太",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.0,
-              "prevRaceNo": 11,
-              "prevFinish": 3,
-              "lineInfo": "1磯島→4二藤／2矢島／5後藤→3吉川／6橋本／7田中",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "橋本紀彰",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
-              "prevRaceNo": 8,
-              "prevFinish": 3,
-              "lineInfo": "1磯島→4二藤／2矢島／5後藤→3吉川／6橋本／7田中",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 11,
-          "riders": [
-            {
-              "carNo": 2,
-              "riderName": "大高彰馬",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 8,
-              "prevFinish": 2,
-              "lineInfo": "1古賀→5川木／2大高→6石川／4大谷→3佐藤／7中曽",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "佐藤亙",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.5,
-              "prevRaceNo": 11,
-              "prevFinish": 5,
-              "lineInfo": "1古賀→5川木／2大高→6石川／4大谷→3佐藤／7中曽",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "大谷靖茂",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -5.0,
-              "prevRaceNo": 9,
-              "prevFinish": 2,
-              "lineInfo": "1古賀→5川木／2大高→6石川／4大谷→3佐藤／7中曽",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "川木敬大",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
-              "prevRaceNo": 7,
-              "prevFinish": 3,
-              "lineInfo": "1古賀→5川木／2大高→6石川／4大谷→3佐藤／7中曽",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "石川恭規",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 9,
-              "prevFinish": 4,
-              "lineInfo": "1古賀→5川木／2大高→6石川／4大谷→3佐藤／7中曽",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "中曽直彦",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 7,
-              "prevFinish": 2,
-              "lineInfo": "1古賀→5川木／2大高→6石川／4大谷→3佐藤／7中曽",
-              "riderMemo": null
-            }
-          ]
-        }
-      ],
-      "notRacing": [],
-      "notes": []
-    },
-    {
-      "venue": "立川",
-      "meeting": "F1 3日目",
-      "races": [
-        {
-          "raceNo": 1,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "藤原亜衣里",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 1,
-              "prevFinish": 7,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "石田春海",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 4.5,
-              "prevRaceNo": 2,
-              "prevFinish": 7,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "豊岡英子",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 1,
-              "prevFinish": 4,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "萩原瑞生",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 4.5,
-              "prevRaceNo": 1,
-              "prevFinish": 6,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 2,
-          "riders": [
-            {
-              "carNo": 3,
-              "riderName": "浦崎貴史",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 4,
-              "prevFinish": 4,
-              "lineInfo": "1伊藤／2森→4齋藤／3浦崎／5田中",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "齋藤仁",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 4.0,
-              "prevRaceNo": 3,
-              "prevFinish": 5,
-              "lineInfo": "1伊藤／2森→4齋藤／3浦崎／5田中",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 3,
-          "riders": [
-            {
-              "carNo": 2,
-              "riderName": "亀井宏佳",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 4.0,
-              "prevRaceNo": 4,
-              "prevFinish": 6,
-              "lineInfo": "1富永／2亀井／3平川→5大薗／4岡田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 3,
-              "riderName": "平川雅晃",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 3,
-              "prevFinish": 3,
-              "lineInfo": "1富永／2亀井／3平川→5大薗／4岡田",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 4,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "中秀平",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 5,
-              "prevFinish": 4,
-              "lineInfo": "1中→5里見／3小磯／4松本→2藤田／6尾崎／7原",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "里見恒平",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 4.0,
-              "prevRaceNo": 7,
-              "prevFinish": 5,
-              "lineInfo": "1中→5里見／3小磯／4松本→2藤田／6尾崎／7原",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "尾崎勝弘",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
-              "prevRaceNo": 5,
-              "prevFinish": 6,
-              "lineInfo": "1中→5里見／3小磯／4松本→2藤田／6尾崎／7原",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "原司",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 5.5,
-              "prevRaceNo": 5,
-              "prevFinish": 7,
-              "lineInfo": "1中→5里見／3小磯／4松本→2藤田／6尾崎／7原",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 5,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "鳥丸晃順",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
-              "prevRaceNo": 7,
-              "prevFinish": 6,
-              "lineInfo": "1鳥丸／2佐藤→5舟山／3小林→7相樂／4庄子→6岡田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 2,
-              "riderName": "佐藤譲士郎",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -4.5,
-              "prevRaceNo": 4,
-              "prevFinish": 1,
-              "lineInfo": "1鳥丸／2佐藤→5舟山／3小林→7相樂／4庄子→6岡田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "舟山佑京",
-              "flagType": "kakure",
-              "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
-              "prevRaceNo": 6,
-              "prevFinish": 3,
-              "lineInfo": "1鳥丸／2佐藤→5舟山／3小林→7相樂／4庄子→6岡田",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "相樂修",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.5,
-              "prevRaceNo": 3,
-              "prevFinish": 1,
-              "lineInfo": "1鳥丸／2佐藤→5舟山／3小林→7相樂／4庄子→6岡田",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 6,
-          "riders": [
-            {
-              "carNo": 1,
-              "riderName": "細田愛未",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.0,
-              "prevRaceNo": 2,
-              "prevFinish": 2,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 2,
-              "riderName": "中嶋里美",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -4.0,
-              "prevRaceNo": 1,
-              "prevFinish": 2,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            },
-            {
-              "carNo": 5,
-              "riderName": "尾方真生",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 1,
-              "prevFinish": 1,
-              "lineInfo": "単騎中心（ライン未確定）",
-              "riderMemo": null
-            }
-          ]
-        },
-        {
-          "raceNo": 7,
-          "riders": [
-            {
-              "carNo": 2,
-              "riderName": "小泉俊也",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 5,
-              "prevFinish": 1,
-              "lineInfo": "4福田→1山本／5田上→2小泉／6小林／7西原→3鶴",
-              "riderMemo": null
-            },
-            {
-              "carNo": 4,
-              "riderName": "福田海響",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -4.0,
-              "prevRaceNo": 7,
-              "prevFinish": 1,
-              "lineInfo": "4福田→1山本／5田上→2小泉／6小林／7西原→3鶴",
-              "riderMemo": null
-            },
-            {
-              "carNo": 6,
-              "riderName": "小林高志",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -3.0,
-              "prevRaceNo": 7,
-              "prevFinish": 2,
-              "lineInfo": "4福田→1山本／5田上→2小泉／6小林／7西原→3鶴",
-              "riderMemo": null
-            },
-            {
-              "carNo": 7,
-              "riderName": "西原裕太郎",
-              "flagType": "megumare",
-              "flagLabel": "恵まれ",
-              "flagValue": -2.0,
-              "prevRaceNo": 6,
-              "prevFinish": 2,
-              "lineInfo": "4福田→1山本／5田上→2小泉／6小林／7西原→3鶴",
-              "riderMemo": null
+              "lineInfo": "［3−7−6］番手",
+              "riderMemo": null,
+              "winRate": 23.8,
+              "top3Rate": 52.3
             }
           ]
         }
@@ -1154,7 +357,7 @@
     },
     {
       "venue": "四日市",
-      "meeting": "F1 3日目",
+      "meeting": "F1・最終日",
       "races": [
         {
           "raceNo": 1,
@@ -1164,22 +367,26 @@
               "riderName": "藤原夏志",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
+              "flagValue": 3,
               "prevRaceNo": 2,
               "prevFinish": 5,
-              "lineInfo": "1白井→7渡会→3荻野／2藤原→4北川／5三好／6北浦",
-              "riderMemo": null
+              "lineInfo": "［2−4−6］先行",
+              "riderMemo": null,
+              "winRate": 3.8,
+              "top3Rate": 38.4
             },
             {
               "carNo": 3,
               "riderName": "荻野哲",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
+              "flagValue": 2,
               "prevRaceNo": 3,
               "prevFinish": 7,
-              "lineInfo": "1白井→7渡会→3荻野／2藤原→4北川／5三好／6北浦",
-              "riderMemo": null
+              "lineInfo": "［1−7−3］3番手",
+              "riderMemo": null,
+              "winRate": 8.3,
+              "top3Rate": 37.5
             },
             {
               "carNo": 5,
@@ -1189,19 +396,23 @@
               "flagValue": -3.5,
               "prevRaceNo": 2,
               "prevFinish": 3,
-              "lineInfo": "1白井→7渡会→3荻野／2藤原→4北川／5三好／6北浦",
-              "riderMemo": null
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 10.5,
+              "top3Rate": 31.5
             },
             {
               "carNo": 6,
               "riderName": "北浦弘幹",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 5.0,
+              "flagValue": 5,
               "prevRaceNo": 2,
               "prevFinish": 6,
-              "lineInfo": "1白井→7渡会→3荻野／2藤原→4北川／5三好／6北浦",
-              "riderMemo": null
+              "lineInfo": "［2−4−6］3番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 9.5
             }
           ]
         },
@@ -1213,11 +424,13 @@
               "riderName": "荻原寿嗣",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 3,
               "prevFinish": 5,
-              "lineInfo": "1下岡→6濱口／2荻原→5小沼／4山崎／7緒方→3飯塚",
-              "riderMemo": null
+              "lineInfo": "［2−5−4］先行",
+              "riderMemo": null,
+              "winRate": 20.8,
+              "top3Rate": 58.3
             },
             {
               "carNo": 4,
@@ -1227,19 +440,23 @@
               "flagValue": -2.5,
               "prevRaceNo": 2,
               "prevFinish": 1,
-              "lineInfo": "1下岡→6濱口／2荻原→5小沼／4山崎／7緒方→3飯塚",
-              "riderMemo": null
+              "lineInfo": "［2−5−4］3番手",
+              "riderMemo": null,
+              "winRate": 4.1,
+              "top3Rate": 45.8
             },
             {
               "carNo": 7,
               "riderName": "緒方慎太朗",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 1,
               "prevFinish": 1,
-              "lineInfo": "1下岡→6濱口／2荻原→5小沼／4山崎／7緒方→3飯塚",
-              "riderMemo": null
+              "lineInfo": "［7−3］先行",
+              "riderMemo": null,
+              "winRate": 16.6,
+              "top3Rate": 55.5
             }
           ]
         },
@@ -1251,11 +468,13 @@
               "riderName": "北野武史",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 4.0,
+              "flagValue": 4,
               "prevRaceNo": 4,
               "prevFinish": 6,
-              "lineInfo": "3田中／4鈴木／5一ノ瀬→1北野→7鈴木／6田頭→2根藤",
-              "riderMemo": null
+              "lineInfo": "［5−1−7］番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 57.1
             },
             {
               "carNo": 2,
@@ -1265,41 +484,49 @@
               "flagValue": 4.5,
               "prevRaceNo": 3,
               "prevFinish": 6,
-              "lineInfo": "3田中／4鈴木／5一ノ瀬→1北野→7鈴木／6田頭→2根藤",
-              "riderMemo": null
+              "lineInfo": "［6−2］番手",
+              "riderMemo": null,
+              "winRate": 32.0,
+              "top3Rate": 52.0
             },
             {
               "carNo": 3,
               "riderName": "田中俊充",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 5,
               "prevFinish": 4,
-              "lineInfo": "3田中／4鈴木／5一ノ瀬→1北野→7鈴木／6田頭→2根藤",
-              "riderMemo": null
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 42.8
             },
             {
               "carNo": 4,
               "riderName": "鈴木誠",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 3,
               "prevFinish": 4,
-              "lineInfo": "3田中／4鈴木／5一ノ瀬→1北野→7鈴木／6田頭→2根藤",
-              "riderMemo": null
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 16.6,
+              "top3Rate": 55.5
             },
             {
               "carNo": 5,
               "riderName": "一ノ瀬匠",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
+              "flagValue": 2,
               "prevRaceNo": 5,
               "prevFinish": 6,
-              "lineInfo": "3田中／4鈴木／5一ノ瀬→1北野→7鈴木／6田頭→2根藤",
-              "riderMemo": null
+              "lineInfo": "［5−1−7］先行",
+              "riderMemo": null,
+              "winRate": 42.8,
+              "top3Rate": 66.6
             }
           ]
         },
@@ -1311,33 +538,39 @@
               "riderName": "坂本周作",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -3.0,
+              "flagValue": -3,
               "prevRaceNo": 6,
               "prevFinish": 2,
-              "lineInfo": "1坂本→4石塚／5今藤→2坂上／6吉武→3三ツ石",
-              "riderMemo": null
+              "lineInfo": "［1−4］先行",
+              "riderMemo": null,
+              "winRate": 20.8,
+              "top3Rate": 29.1
             },
             {
               "carNo": 3,
               "riderName": "三ツ石康洋",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -4.0,
+              "flagValue": -4,
               "prevRaceNo": 7,
               "prevFinish": 2,
-              "lineInfo": "1坂本→4石塚／5今藤→2坂上／6吉武→3三ツ石",
-              "riderMemo": null
+              "lineInfo": "［6−3］番手",
+              "riderMemo": null,
+              "winRate": 4.5,
+              "top3Rate": 18.1
             },
             {
               "carNo": 6,
               "riderName": "吉武信太朗",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -4.0,
+              "flagValue": -4,
               "prevRaceNo": 7,
               "prevFinish": 3,
-              "lineInfo": "1坂本→4石塚／5今藤→2坂上／6吉武→3三ツ石",
-              "riderMemo": null
+              "lineInfo": "［6−3］先行",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 13.0
             }
           ]
         },
@@ -1352,8 +585,10 @@
               "flagValue": 3.5,
               "prevRaceNo": 8,
               "prevFinish": 5,
-              "lineInfo": "3小川／4柿本→1五十嵐／5月森→2山崎／6出澤",
-              "riderMemo": null
+              "lineInfo": "［4−1−6］番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 16.6
             },
             {
               "carNo": 2,
@@ -1363,19 +598,23 @@
               "flagValue": 2.5,
               "prevRaceNo": 8,
               "prevFinish": 4,
-              "lineInfo": "3小川／4柿本→1五十嵐／5月森→2山崎／6出澤",
-              "riderMemo": null
+              "lineInfo": "［5−2］番手",
+              "riderMemo": null,
+              "winRate": 3.5,
+              "top3Rate": 21.4
             },
             {
               "carNo": 6,
               "riderName": "出澤拓也",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 5.0,
+              "flagValue": 5,
               "prevRaceNo": 7,
               "prevFinish": 7,
-              "lineInfo": "3小川／4柿本→1五十嵐／5月森→2山崎／6出澤",
-              "riderMemo": null
+              "lineInfo": "［4−1−6］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 0.0
             }
           ]
         },
@@ -1387,22 +626,26 @@
               "riderName": "小酒大勇",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
+              "flagValue": 3,
               "prevRaceNo": 6,
               "prevFinish": 4,
-              "lineInfo": "1小酒→4小谷→7内山／2鈴木→6吉田／5五十嵐→3荻原",
-              "riderMemo": null
+              "lineInfo": "［1−4−7］先行",
+              "riderMemo": null,
+              "winRate": 3.4,
+              "top3Rate": 27.5
             },
             {
               "carNo": 2,
               "riderName": "鈴木謙太郎",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 8,
               "prevFinish": 3,
-              "lineInfo": "1小酒→4小谷→7内山／2鈴木→6吉田／5五十嵐→3荻原",
-              "riderMemo": null
+              "lineInfo": "［2−6］先行",
+              "riderMemo": null,
+              "winRate": 3.1,
+              "top3Rate": 18.7
             },
             {
               "carNo": 6,
@@ -1412,19 +655,23 @@
               "flagValue": 2.5,
               "prevRaceNo": 6,
               "prevFinish": 5,
-              "lineInfo": "1小酒→4小谷→7内山／2鈴木→6吉田／5五十嵐→3荻原",
-              "riderMemo": null
+              "lineInfo": "［2−6］番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 16.6
             },
             {
               "carNo": 7,
               "riderName": "内山貴裕",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
+              "flagValue": 2,
               "prevRaceNo": 7,
               "prevFinish": 5,
-              "lineInfo": "1小酒→4小谷→7内山／2鈴木→6吉田／5五十嵐→3荻原",
-              "riderMemo": null
+              "lineInfo": "［1−4−7］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 8.6
             }
           ]
         },
@@ -1436,33 +683,39 @@
               "riderName": "松岡貴久",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 10,
               "prevFinish": 3,
-              "lineInfo": "1松岡→5小林／2南部→7窓場／6鈴木→3大槻→4土屋",
-              "riderMemo": null
+              "lineInfo": "［1−5］先行",
+              "riderMemo": null,
+              "winRate": 21.7,
+              "top3Rate": 47.8
             },
             {
               "carNo": 3,
               "riderName": "大槻寛徳",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 3.0,
+              "flagValue": 3,
               "prevRaceNo": 11,
               "prevFinish": 7,
-              "lineInfo": "1松岡→5小林／2南部→7窓場／6鈴木→3大槻→4土屋",
-              "riderMemo": null
+              "lineInfo": "［6−3−4］番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 45.4
             },
             {
               "carNo": 4,
               "riderName": "土屋壮登",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 8,
               "prevFinish": 2,
-              "lineInfo": "1松岡→5小林／2南部→7窓場／6鈴木→3大槻→4土屋",
-              "riderMemo": null
+              "lineInfo": "［6−3−4］3番手",
+              "riderMemo": null,
+              "winRate": 13.6,
+              "top3Rate": 31.8
             },
             {
               "carNo": 5,
@@ -1472,19 +725,23 @@
               "flagValue": 3.5,
               "prevRaceNo": 11,
               "prevFinish": 5,
-              "lineInfo": "1松岡→5小林／2南部→7窓場／6鈴木→3大槻→4土屋",
-              "riderMemo": null
+              "lineInfo": "［1−5］番手",
+              "riderMemo": null,
+              "winRate": 11.5,
+              "top3Rate": 42.3
             },
             {
               "carNo": 6,
               "riderName": "鈴木浩太",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 10,
               "prevFinish": 5,
-              "lineInfo": "1松岡→5小林／2南部→7窓場／6鈴木→3大槻→4土屋",
-              "riderMemo": null
+              "lineInfo": "［6−3−4］先行",
+              "riderMemo": null,
+              "winRate": 8.6,
+              "top3Rate": 43.4
             }
           ]
         },
@@ -1496,33 +753,39 @@
               "riderName": "友定祐己",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 8,
               "prevFinish": 1,
-              "lineInfo": "1飯野→4竹内／2吉本／3小川→7濱田／5友定／6張野",
-              "riderMemo": null
+              "lineInfo": "［3−7−5］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 56.5
             },
             {
               "carNo": 6,
               "riderName": "張野幸聖",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -2.0,
+              "flagValue": -2,
               "prevRaceNo": 9,
               "prevFinish": 1,
-              "lineInfo": "1飯野→4竹内／2吉本／3小川→7濱田／5友定／6張野",
-              "riderMemo": null
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 10.0,
+              "top3Rate": 23.3
             },
             {
               "carNo": 7,
               "riderName": "濱田浩司",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 5.0,
+              "flagValue": 5,
               "prevRaceNo": 12,
               "prevFinish": 6,
-              "lineInfo": "1飯野→4竹内／2吉本／3小川→7濱田／5友定／6張野",
-              "riderMemo": null
+              "lineInfo": "［3−7−5］番手",
+              "riderMemo": null,
+              "winRate": 8.6,
+              "top3Rate": 47.8
             }
           ]
         },
@@ -1534,22 +797,26 @@
               "riderName": "中島詩音",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -3.0,
+              "flagValue": -3,
               "prevRaceNo": 12,
               "prevFinish": 4,
-              "lineInfo": "1皿屋→5山内／3庄子／4中島→2岡村→7近藤／6明田",
-              "riderMemo": null
+              "lineInfo": "［4−2−7］先行",
+              "riderMemo": null,
+              "winRate": 38.4,
+              "top3Rate": 61.5
             },
             {
               "carNo": 5,
               "riderName": "山内卓也",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -3.0,
+              "flagValue": -3,
               "prevRaceNo": 6,
               "prevFinish": 1,
-              "lineInfo": "1皿屋→5山内／3庄子／4中島→2岡村→7近藤／6明田",
-              "riderMemo": null
+              "lineInfo": "［1−5］番手",
+              "riderMemo": null,
+              "winRate": 6.0,
+              "top3Rate": 45.4
             },
             {
               "carNo": 6,
@@ -1559,19 +826,23 @@
               "flagValue": 2.5,
               "prevRaceNo": 10,
               "prevFinish": 6,
-              "lineInfo": "1皿屋→5山内／3庄子／4中島→2岡村→7近藤／6明田",
-              "riderMemo": null
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 4.0,
+              "top3Rate": 28.0
             },
             {
               "carNo": 7,
               "riderName": "近藤俊明",
               "flagType": "kakure",
               "flagLabel": "隠れ好調",
-              "flagValue": 2.0,
+              "flagValue": 2,
               "prevRaceNo": 9,
               "prevFinish": 3,
-              "lineInfo": "1皿屋→5山内／3庄子／4中島→2岡村→7近藤／6明田",
-              "riderMemo": null
+              "lineInfo": "［4−2−7］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 33.3
             }
           ]
         },
@@ -1586,19 +857,23 @@
               "flagValue": -2.5,
               "prevRaceNo": 3,
               "prevFinish": 1,
-              "lineInfo": "1林→7西村／3内山→4岩本／5池田→2丸山／6栗田",
-              "riderMemo": null
+              "lineInfo": "［1−7］先行",
+              "riderMemo": null,
+              "winRate": 23.8,
+              "top3Rate": 76.1
             },
             {
               "carNo": 5,
               "riderName": "池田充槻",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -4.0,
+              "flagValue": -4,
               "prevRaceNo": 4,
               "prevFinish": 1,
-              "lineInfo": "1林→7西村／3内山→4岩本／5池田→2丸山／6栗田",
-              "riderMemo": null
+              "lineInfo": "［5−2−6］先行",
+              "riderMemo": null,
+              "winRate": 50.0,
+              "top3Rate": 75.0
             }
           ]
         },
@@ -1610,22 +885,1003 @@
               "riderName": "山田久徳",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -4.0,
+              "flagValue": -4,
               "prevRaceNo": 11,
               "prevFinish": 2,
-              "lineInfo": "2篠田→4鈴木／3山田／5芦澤／6児玉／7佐藤→1小倉",
-              "riderMemo": null
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 29.6,
+              "top3Rate": 51.8
             },
             {
               "carNo": 7,
               "riderName": "佐藤壮志",
               "flagType": "megumare",
               "flagLabel": "恵まれ",
-              "flagValue": -3.0,
+              "flagValue": -3,
               "prevRaceNo": 11,
               "prevFinish": 1,
-              "lineInfo": "2篠田→4鈴木／3山田／5芦澤／6児玉／7佐藤→1小倉",
-              "riderMemo": null
+              "lineInfo": "［7−1］先行",
+              "riderMemo": null,
+              "winRate": 10.5,
+              "top3Rate": 42.1
+            }
+          ]
+        }
+      ],
+      "notRacing": [],
+      "notes": []
+    },
+    {
+      "venue": "立川",
+      "meeting": "F2・最終日",
+      "races": [
+        {
+          "raceNo": 1,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "藤原亜衣里",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 1,
+              "prevFinish": 7,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 0.0
+            },
+            {
+              "carNo": 3,
+              "riderName": "石田春海",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "prevRaceNo": 2,
+              "prevFinish": 7,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 5.5,
+              "top3Rate": 11.1
+            },
+            {
+              "carNo": 4,
+              "riderName": "豊岡英子",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 1,
+              "prevFinish": 4,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 4.1,
+              "top3Rate": 45.8
+            },
+            {
+              "carNo": 6,
+              "riderName": "萩原瑞生",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "prevRaceNo": 1,
+              "prevFinish": 6,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 5.0,
+              "top3Rate": 20.0
+            }
+          ]
+        },
+        {
+          "raceNo": 2,
+          "riders": [
+            {
+              "carNo": 3,
+              "riderName": "浦崎貴史",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 4,
+              "prevFinish": 4,
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 28.5
+            },
+            {
+              "carNo": 4,
+              "riderName": "齋藤仁",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4,
+              "prevRaceNo": 3,
+              "prevFinish": 5,
+              "lineInfo": "［2−4−5］番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 29.6
+            }
+          ]
+        },
+        {
+          "raceNo": 3,
+          "riders": [
+            {
+              "carNo": 2,
+              "riderName": "亀井宏佳",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4,
+              "prevRaceNo": 4,
+              "prevFinish": 6,
+              "lineInfo": "［3−5−2−4］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 19.2
+            },
+            {
+              "carNo": 3,
+              "riderName": "平川雅晃",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 3,
+              "prevFinish": 3,
+              "lineInfo": "［3−5−2−4］先行",
+              "riderMemo": null,
+              "winRate": 14.2,
+              "top3Rate": 38.0
+            }
+          ]
+        },
+        {
+          "raceNo": 4,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "中秀平",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 5,
+              "prevFinish": 4,
+              "lineInfo": "［1−5−6］先行",
+              "riderMemo": null,
+              "winRate": 8.3,
+              "top3Rate": 62.5
+            },
+            {
+              "carNo": 5,
+              "riderName": "里見恒平",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4,
+              "prevRaceNo": 7,
+              "prevFinish": 5,
+              "lineInfo": "［1−5−6］番手",
+              "riderMemo": null,
+              "winRate": 20.0,
+              "top3Rate": 40.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "尾崎勝弘",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2,
+              "prevRaceNo": 5,
+              "prevFinish": 6,
+              "lineInfo": "［1−5−6］3番手",
+              "riderMemo": null,
+              "winRate": 7.1,
+              "top3Rate": 7.1
+            },
+            {
+              "carNo": 7,
+              "riderName": "原司",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.5,
+              "prevRaceNo": 5,
+              "prevFinish": 7,
+              "lineInfo": "［4−2−7］3番手",
+              "riderMemo": null,
+              "winRate": 15.3,
+              "top3Rate": 50.0
+            }
+          ]
+        },
+        {
+          "raceNo": 5,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "鳥丸晃順",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 7,
+              "prevFinish": 6,
+              "lineInfo": "［4−6−1］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 33.3
+            },
+            {
+              "carNo": 2,
+              "riderName": "佐藤譲士郎",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -4.5,
+              "prevRaceNo": 4,
+              "prevFinish": 1,
+              "lineInfo": "［2−5］先行",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 66.6
+            },
+            {
+              "carNo": 5,
+              "riderName": "舟山佑京",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2,
+              "prevRaceNo": 6,
+              "prevFinish": 3,
+              "lineInfo": "［2−5］番手",
+              "riderMemo": null,
+              "winRate": 16.6,
+              "top3Rate": 66.6
+            },
+            {
+              "carNo": 7,
+              "riderName": "相樂修",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2.5,
+              "prevRaceNo": 3,
+              "prevFinish": 1,
+              "lineInfo": "［3−7］番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 47.6
+            }
+          ]
+        },
+        {
+          "raceNo": 6,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "細田愛未",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2,
+              "prevRaceNo": 2,
+              "prevFinish": 2,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 4.1,
+              "top3Rate": 66.6
+            },
+            {
+              "carNo": 2,
+              "riderName": "中嶋里美",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -4,
+              "prevRaceNo": 1,
+              "prevFinish": 2,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 6.2,
+              "top3Rate": 31.2
+            },
+            {
+              "carNo": 5,
+              "riderName": "尾方真生",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 1,
+              "prevFinish": 1,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 61.9,
+              "top3Rate": 90.4
+            }
+          ]
+        },
+        {
+          "raceNo": 7,
+          "riders": [
+            {
+              "carNo": 2,
+              "riderName": "小泉俊也",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 5,
+              "prevFinish": 1,
+              "lineInfo": "［5−2］番手",
+              "riderMemo": null,
+              "winRate": 33.3,
+              "top3Rate": 59.2
+            },
+            {
+              "carNo": 4,
+              "riderName": "福田海響",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -4,
+              "prevRaceNo": 7,
+              "prevFinish": 1,
+              "lineInfo": "［4−1−6］先行",
+              "riderMemo": null,
+              "winRate": 80.0,
+              "top3Rate": 100.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "小林高志",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 7,
+              "prevFinish": 2,
+              "lineInfo": "［4−1−6］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 25.0
+            },
+            {
+              "carNo": 7,
+              "riderName": "西原裕太郎",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2,
+              "prevRaceNo": 6,
+              "prevFinish": 2,
+              "lineInfo": "［7−3］先行",
+              "riderMemo": null,
+              "winRate": 44.4,
+              "top3Rate": 94.4
+            }
+          ]
+        }
+      ],
+      "notRacing": [],
+      "notes": []
+    },
+    {
+      "venue": "静岡",
+      "meeting": "F2・2日目",
+      "races": [
+        {
+          "raceNo": 1,
+          "riders": [
+            {
+              "carNo": 2,
+              "riderName": "関根崇人",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4,
+              "prevRaceNo": 2,
+              "prevFinish": 6,
+              "lineInfo": "［2−5］先行",
+              "riderMemo": null,
+              "winRate": 12.5,
+              "top3Rate": 41.6
+            },
+            {
+              "carNo": 3,
+              "riderName": "小林和彦",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "prevRaceNo": 4,
+              "prevFinish": 5,
+              "lineInfo": "［7−3］番手",
+              "riderMemo": null,
+              "winRate": 22.2,
+              "top3Rate": 44.4
+            },
+            {
+              "carNo": 4,
+              "riderName": "小塚潤",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 2,
+              "prevFinish": 5,
+              "lineInfo": "［1−6−4］3番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 23.8
+            },
+            {
+              "carNo": 5,
+              "riderName": "遠澤健二",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "prevRaceNo": 1,
+              "prevFinish": 6,
+              "lineInfo": "［2−5］番手",
+              "riderMemo": null,
+              "winRate": 3.7,
+              "top3Rate": 7.4
+            }
+          ]
+        },
+        {
+          "raceNo": 2,
+          "riders": [
+            {
+              "carNo": 3,
+              "riderName": "小川辰徳",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "prevRaceNo": 4,
+              "prevFinish": 4,
+              "lineInfo": "［3−6］先行",
+              "riderMemo": null,
+              "winRate": 12.0,
+              "top3Rate": 36.0
+            },
+            {
+              "carNo": 5,
+              "riderName": "鈴木康平",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "prevRaceNo": 1,
+              "prevFinish": 7,
+              "lineInfo": "［5−7−1］先行",
+              "riderMemo": null,
+              "winRate": 5.0,
+              "top3Rate": 55.0
+            },
+            {
+              "carNo": 7,
+              "riderName": "安坂洋一",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 1,
+              "prevFinish": 4,
+              "lineInfo": "［5−7−1］番手",
+              "riderMemo": null,
+              "winRate": 10.3,
+              "top3Rate": 24.1
+            }
+          ]
+        },
+        {
+          "raceNo": 3,
+          "riders": [
+            {
+              "carNo": 5,
+              "riderName": "桜井雄太",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3.5,
+              "prevRaceNo": 3,
+              "prevFinish": 2,
+              "lineInfo": "［5−2］先行",
+              "riderMemo": null,
+              "winRate": 37.5,
+              "top3Rate": 70.8
+            },
+            {
+              "carNo": 7,
+              "riderName": "齊藤宏樹",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -4,
+              "prevRaceNo": 2,
+              "prevFinish": 2,
+              "lineInfo": "［7−3］先行",
+              "riderMemo": null,
+              "winRate": 42.8,
+              "top3Rate": 61.9
+            }
+          ]
+        },
+        {
+          "raceNo": 4,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "邊見斎",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2,
+              "prevRaceNo": 4,
+              "prevFinish": 2,
+              "lineInfo": "［5−1−4］番手",
+              "riderMemo": null,
+              "winRate": 12.5,
+              "top3Rate": 45.8
+            },
+            {
+              "carNo": 3,
+              "riderName": "大中拓磨",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -5,
+              "prevRaceNo": 1,
+              "prevFinish": 2,
+              "lineInfo": "［3−6］先行",
+              "riderMemo": null,
+              "winRate": 30.0,
+              "top3Rate": 65.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "藤野竜也",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -4,
+              "prevRaceNo": 2,
+              "prevFinish": 1,
+              "lineInfo": "［5−1−4］3番手",
+              "riderMemo": null,
+              "winRate": 16.6,
+              "top3Rate": 75.0
+            },
+            {
+              "carNo": 5,
+              "riderName": "中野楚樂",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 4,
+              "prevFinish": 1,
+              "lineInfo": "［5−1−4］先行",
+              "riderMemo": null,
+              "winRate": 85.7,
+              "top3Rate": 100.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "白崎芳典",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2.5,
+              "prevRaceNo": 1,
+              "prevFinish": 1,
+              "lineInfo": "［3−6］番手",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 37.5
+            },
+            {
+              "carNo": 7,
+              "riderName": "山田圭二",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2,
+              "prevRaceNo": 3,
+              "prevFinish": 3,
+              "lineInfo": "［2−7］番手",
+              "riderMemo": null,
+              "winRate": 8.3,
+              "top3Rate": 41.6
+            }
+          ]
+        },
+        {
+          "raceNo": 5,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "清水彩那",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "prevRaceNo": 6,
+              "prevFinish": 4,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 38.0
+            },
+            {
+              "carNo": 3,
+              "riderName": "佐藤乃愛",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "prevRaceNo": 5,
+              "prevFinish": 5,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 14.2
+            },
+            {
+              "carNo": 5,
+              "riderName": "川原未紀",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 6,
+              "prevFinish": 6,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 6.6,
+              "top3Rate": 40.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "緒方詩央里",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -4,
+              "prevRaceNo": 6,
+              "prevFinish": 3,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 33.3,
+              "top3Rate": 71.4
+            },
+            {
+              "carNo": 7,
+              "riderName": "野口諭実可",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2.5,
+              "prevRaceNo": 6,
+              "prevFinish": 2,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 3.8,
+              "top3Rate": 26.9
+            }
+          ]
+        },
+        {
+          "raceNo": 6,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "松井優佳",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2,
+              "prevRaceNo": 5,
+              "prevFinish": 3,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 28.5,
+              "top3Rate": 71.4
+            },
+            {
+              "carNo": 2,
+              "riderName": "石井寛子",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3.5,
+              "prevRaceNo": 6,
+              "prevFinish": 1,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 37.5,
+              "top3Rate": 79.1
+            },
+            {
+              "carNo": 4,
+              "riderName": "三宅玲奈",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "prevRaceNo": 6,
+              "prevFinish": 5,
+              "lineInfo": "ライン無し",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 25.9
+            }
+          ]
+        },
+        {
+          "raceNo": 7,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "三浦稔希",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.5,
+              "prevRaceNo": 10,
+              "prevFinish": 7,
+              "lineInfo": "［6−1−7］番手",
+              "riderMemo": null,
+              "winRate": 9.0,
+              "top3Rate": 40.9
+            },
+            {
+              "carNo": 2,
+              "riderName": "根本雄紀",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 9,
+              "prevFinish": 5,
+              "lineInfo": "［4−2］番手",
+              "riderMemo": null,
+              "winRate": 8.3,
+              "top3Rate": 50.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "吉田夢希斗",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 10,
+              "prevFinish": 4,
+              "lineInfo": "［4−2］先行",
+              "riderMemo": null,
+              "winRate": 4.1,
+              "top3Rate": 25.0
+            }
+          ]
+        },
+        {
+          "raceNo": 8,
+          "riders": [
+            {
+              "carNo": 2,
+              "riderName": "柴田祐也",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 7,
+              "prevFinish": 6,
+              "lineInfo": "［7−2］番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 19.0
+            },
+            {
+              "carNo": 3,
+              "riderName": "神山尚",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2,
+              "prevRaceNo": 9,
+              "prevFinish": 7,
+              "lineInfo": "［3−4］先行",
+              "riderMemo": null,
+              "winRate": 16.6,
+              "top3Rate": 33.3
+            },
+            {
+              "carNo": 4,
+              "riderName": "齋藤昌弘",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "prevRaceNo": 8,
+              "prevFinish": 5,
+              "lineInfo": "［3−4］番手",
+              "riderMemo": null,
+              "winRate": 4.1,
+              "top3Rate": 29.1
+            },
+            {
+              "carNo": 7,
+              "riderName": "山田隼司",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "prevRaceNo": 10,
+              "prevFinish": 6,
+              "lineInfo": "［7−2］先行",
+              "riderMemo": null,
+              "winRate": 12.0,
+              "top3Rate": 32.0
+            }
+          ]
+        },
+        {
+          "raceNo": 9,
+          "riders": [
+            {
+              "carNo": 2,
+              "riderName": "原真司",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2,
+              "prevRaceNo": 9,
+              "prevFinish": 1,
+              "lineInfo": "［5−2］番手",
+              "riderMemo": null,
+              "winRate": 15.7,
+              "top3Rate": 47.3
+            },
+            {
+              "carNo": 3,
+              "riderName": "佐々木吉徳",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2.5,
+              "prevRaceNo": 10,
+              "prevFinish": 1,
+              "lineInfo": "［3−7−6］先行",
+              "riderMemo": null,
+              "winRate": 36.3,
+              "top3Rate": 59.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "上原龍",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2,
+              "prevRaceNo": 11,
+              "prevFinish": 7,
+              "lineInfo": "［1−4］番手",
+              "riderMemo": null,
+              "winRate": 12.5,
+              "top3Rate": 50.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "山口茂",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2,
+              "prevRaceNo": 9,
+              "prevFinish": 3,
+              "lineInfo": "［3−7−6］3番手",
+              "riderMemo": null,
+              "winRate": 11.1,
+              "top3Rate": 22.2
+            }
+          ]
+        },
+        {
+          "raceNo": 10,
+          "riders": [
+            {
+              "carNo": 1,
+              "riderName": "磯島康祐",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 11,
+              "prevFinish": 4,
+              "lineInfo": "［1−4−7］先行",
+              "riderMemo": null,
+              "winRate": 44.4,
+              "top3Rate": 61.1
+            },
+            {
+              "carNo": 2,
+              "riderName": "矢島一弥",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2.5,
+              "prevRaceNo": 10,
+              "prevFinish": 3,
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 0.0,
+              "top3Rate": 33.3
+            },
+            {
+              "carNo": 4,
+              "riderName": "二藤元太",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -2,
+              "prevRaceNo": 11,
+              "prevFinish": 3,
+              "lineInfo": "［1−4−7］番手",
+              "riderMemo": null,
+              "winRate": 20.8,
+              "top3Rate": 54.1
+            },
+            {
+              "carNo": 6,
+              "riderName": "橋本紀彰",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2,
+              "prevRaceNo": 8,
+              "prevFinish": 3,
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 6.2,
+              "top3Rate": 31.2
+            }
+          ]
+        },
+        {
+          "raceNo": 11,
+          "riders": [
+            {
+              "carNo": 2,
+              "riderName": "大高彰馬",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 8,
+              "prevFinish": 2,
+              "lineInfo": "［2−6］先行",
+              "riderMemo": null,
+              "winRate": 25.0,
+              "top3Rate": 25.0
+            },
+            {
+              "carNo": 3,
+              "riderName": "佐藤亙",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "prevRaceNo": 11,
+              "prevFinish": 5,
+              "lineInfo": "［4−3］番手",
+              "riderMemo": null,
+              "winRate": 28.5,
+              "top3Rate": 76.1
+            },
+            {
+              "carNo": 4,
+              "riderName": "大谷靖茂",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -5,
+              "prevRaceNo": 9,
+              "prevFinish": 2,
+              "lineInfo": "［4−3］先行",
+              "riderMemo": null,
+              "winRate": 25.0,
+              "top3Rate": 62.5
+            },
+            {
+              "carNo": 5,
+              "riderName": "川木敬大",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2,
+              "prevRaceNo": 7,
+              "prevFinish": 3,
+              "lineInfo": "［1−5］番手",
+              "riderMemo": null,
+              "winRate": 5.5,
+              "top3Rate": 61.1
+            },
+            {
+              "carNo": 6,
+              "riderName": "石川恭規",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3,
+              "prevRaceNo": 9,
+              "prevFinish": 4,
+              "lineInfo": "［2−6］番手",
+              "riderMemo": null,
+              "winRate": 4.7,
+              "top3Rate": 28.5
+            },
+            {
+              "carNo": 7,
+              "riderName": "中曽直彦",
+              "flagType": "megumare",
+              "flagLabel": "恵まれ",
+              "flagValue": -3,
+              "prevRaceNo": 7,
+              "prevFinish": 2,
+              "lineInfo": "単騎",
+              "riderMemo": null,
+              "winRate": 9.5,
+              "top3Rate": 52.3
             }
           ]
         }
