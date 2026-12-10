@@ -1,0 +1,3339 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:40:37+09:00",
+  "dataType": "keirin-pickup-races",
+  "venues": [
+    {
+      "venue": "高知",
+      "meeting": "F1 3日目",
+      "meetingNote": null,
+      "races": [
+        {
+          "raceNo": 1,
+          "postTime": "20:41",
+          "raceClass": "ガールズ一般",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "村田奈穂",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 2R 4着・上がり15.7で上がり順位1.0位"
+            },
+            {
+              "carNo": 2,
+              "riderName": "加藤舞",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 1R 4着・上がり16.1で上がり順位2.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "村田奈穂",
+              "points": 54.52
+            },
+            {
+              "carNo": 2,
+              "riderName": "加藤舞",
+              "points": 53.7
+            },
+            {
+              "carNo": 3,
+              "riderName": "渡部遥",
+              "points": 51.96
+            },
+            {
+              "carNo": 4,
+              "riderName": "鈴木樹里",
+              "points": 49.95
+            },
+            {
+              "carNo": 5,
+              "riderName": "露谷菜々花",
+              "points": 49.65
+            },
+            {
+              "carNo": 6,
+              "riderName": "羽田野愛花",
+              "points": 46.19
+            },
+            {
+              "carNo": 7,
+              "riderName": "仲井リコ",
+              "points": 44.42
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 2,
+          "postTime": "21:05",
+          "raceClass": "チャレンジ一般",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "増成富夫",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 7R 7着・上がり15.9で上がり順位4.5位"
+            },
+            {
+              "carNo": 5,
+              "riderName": "井山和裕",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 4R 4着・上がり15.2で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "仙石淳",
+              "points": 72.45
+            },
+            {
+              "carNo": 2,
+              "riderName": "増成富夫",
+              "points": 70.59
+            },
+            {
+              "carNo": 3,
+              "riderName": "爲田学",
+              "points": 69.62
+            },
+            {
+              "carNo": 4,
+              "riderName": "松本一成",
+              "points": 69.48
+            },
+            {
+              "carNo": 5,
+              "riderName": "井山和裕",
+              "points": 66.81
+            },
+            {
+              "carNo": 6,
+              "riderName": "梶山大輔",
+              "points": 62.13
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 3,
+          "postTime": "21:29",
+          "raceClass": "チャレンジ一般",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "浦野慈生",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 6R 7着・上がり15.1で上がり順位2.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "大室翔",
+              "points": 72.95
+            },
+            {
+              "carNo": 2,
+              "riderName": "浦野慈生",
+              "points": 68.4
+            },
+            {
+              "carNo": 3,
+              "riderName": "横田政直",
+              "points": 67.61
+            },
+            {
+              "carNo": 4,
+              "riderName": "藤原義浩",
+              "points": 66.4
+            },
+            {
+              "carNo": 5,
+              "riderName": "赤星俊光",
+              "points": 66.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "竹村達也",
+              "points": 64.96
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 4,
+          "postTime": "21:53",
+          "raceClass": "チャレンジ選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "山下季秦",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 6R 5着・上がり15.1で上がり順位2.5位"
+            },
+            {
+              "carNo": 5,
+              "riderName": "永田修一",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 7R 6着・上がり15.7で上がり順位3.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "齋藤仁",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 5R 5着・上がり15.2で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "入田龍馬",
+              "points": 76.18
+            },
+            {
+              "carNo": 2,
+              "riderName": "黒田充",
+              "points": 73.77
+            },
+            {
+              "carNo": 3,
+              "riderName": "山下季秦",
+              "points": 73.23
+            },
+            {
+              "carNo": 4,
+              "riderName": "三木翔太",
+              "points": 70.72
+            },
+            {
+              "carNo": 5,
+              "riderName": "永田修一",
+              "points": 70.7
+            },
+            {
+              "carNo": 6,
+              "riderName": "齋藤仁",
+              "points": 69.16
+            },
+            {
+              "carNo": 7,
+              "riderName": "土居佑次",
+              "points": 68.66
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 5,
+          "postTime": "22:18",
+          "raceClass": "チャレンジ選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "佐藤有輝",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 6R 6着・上がり15.1で上がり順位2.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "福地晶",
+              "points": 76.28
+            },
+            {
+              "carNo": 2,
+              "riderName": "佐藤有輝",
+              "points": 73.77
+            },
+            {
+              "carNo": 3,
+              "riderName": "小磯知也",
+              "points": 71.79
+            },
+            {
+              "carNo": 4,
+              "riderName": "曽我部匡史",
+              "points": 70.08
+            },
+            {
+              "carNo": 5,
+              "riderName": "清家大夢",
+              "points": 69.52
+            },
+            {
+              "carNo": 6,
+              "riderName": "煤賀隆幸",
+              "points": 68.84
+            },
+            {
+              "carNo": 7,
+              "riderName": "野崎修一",
+              "points": 65.92
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 6,
+          "postTime": "22:45",
+          "raceClass": "ガールズ決勝",
+          "flaggedRiders": [
+            {
+              "carNo": 7,
+              "riderName": "藤原春陽",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 1R 5着・上がり16.0で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "吉川美穂",
+              "points": 57.85
+            },
+            {
+              "carNo": 2,
+              "riderName": "竹野百香",
+              "points": 57.83
+            },
+            {
+              "carNo": 3,
+              "riderName": "奥井迪",
+              "points": 52.31
+            },
+            {
+              "carNo": 4,
+              "riderName": "荒川ひかり",
+              "points": 52.23
+            },
+            {
+              "carNo": 5,
+              "riderName": "赤池七虹",
+              "points": 51.37
+            },
+            {
+              "carNo": 6,
+              "riderName": "高橋美沙紀",
+              "points": 51.06
+            },
+            {
+              "carNo": 7,
+              "riderName": "藤原春陽",
+              "points": 50.83
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        }
+      ]
+    },
+    {
+      "venue": "松戸",
+      "meeting": "F1 2日目",
+      "meetingNote": null,
+      "races": [
+        {
+          "raceNo": 1,
+          "postTime": "15:54",
+          "raceClass": "Ａ級一般",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "阿久津修",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 2R 5着・上がり10.9で上がり順位3.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "滝山実",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 4R 6着・上がり10.5で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "大川栄二",
+              "points": 84.95
+            },
+            {
+              "carNo": 2,
+              "riderName": "宮倉勇",
+              "points": 81.2
+            },
+            {
+              "carNo": 3,
+              "riderName": "阿久津修",
+              "points": 87.05
+            },
+            {
+              "carNo": 4,
+              "riderName": "小林卓人",
+              "points": 90.27
+            },
+            {
+              "carNo": 5,
+              "riderName": "伊早坂駿一",
+              "points": 83.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "滝山実",
+              "points": 80.72
+            },
+            {
+              "carNo": 7,
+              "riderName": "加藤駿",
+              "points": 86.38
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 2,
+          "postTime": "16:17",
+          "raceClass": "Ａ級一般",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "立花成泰",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 2R 6着・上がり10.8で上がり順位1.5位"
+            },
+            {
+              "carNo": 3,
+              "riderName": "竹田和幸",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 3R 6着・上がり10.4で上がり順位4.0位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "須賀和彦",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 4R 4着・上がり10.4で上がり順位2.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "有馬雄二",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.5,
+              "basis": "12/10 2R 7着・上がり10.8で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "山本天平",
+              "points": 85.16
+            },
+            {
+              "carNo": 2,
+              "riderName": "立花成泰",
+              "points": 84.28
+            },
+            {
+              "carNo": 3,
+              "riderName": "竹田和幸",
+              "points": 82.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "須賀和彦",
+              "points": 85.76
+            },
+            {
+              "carNo": 5,
+              "riderName": "水書義弘",
+              "points": 84.13
+            },
+            {
+              "carNo": 6,
+              "riderName": "有馬雄二",
+              "points": 79.59
+            },
+            {
+              "carNo": 7,
+              "riderName": "小川祐司",
+              "points": 84.62
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 3,
+          "postTime": "16:42",
+          "raceClass": "Ａ級準決勝",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "望月紀男",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 3R 3着・上がり10.1で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "望月紀男",
+              "points": 86.5
+            },
+            {
+              "carNo": 2,
+              "riderName": "原井剣也",
+              "points": 87.29
+            },
+            {
+              "carNo": 3,
+              "riderName": "小橋明紀",
+              "points": 92.9
+            },
+            {
+              "carNo": 4,
+              "riderName": "村田瑞季",
+              "points": 94.05
+            },
+            {
+              "carNo": 5,
+              "riderName": "森田康嗣",
+              "points": 89.66
+            },
+            {
+              "carNo": 6,
+              "riderName": "太田黒大心",
+              "points": 85.7
+            },
+            {
+              "carNo": 7,
+              "riderName": "渡邉晴智",
+              "points": 90.5
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 6,
+          "postTime": "17:55",
+          "raceClass": "Ｓ級一般",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "内山貴裕",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 11R 7着・上がり10.3で上がり順位4.5位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "津村洸次郎",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 9R 5着・上がり9.9で上がり順位2.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "鈴木浩太",
+              "points": 97.38
+            },
+            {
+              "carNo": 2,
+              "riderName": "小笠原光",
+              "points": 94.36
+            },
+            {
+              "carNo": 3,
+              "riderName": "内山貴裕",
+              "points": 93.69
+            },
+            {
+              "carNo": 4,
+              "riderName": "近藤俊明",
+              "points": 98.06
+            },
+            {
+              "carNo": 5,
+              "riderName": "伊東佑晟",
+              "points": 94.88
+            },
+            {
+              "carNo": 6,
+              "riderName": "津村洸次郎",
+              "points": 93.4
+            },
+            {
+              "carNo": 7,
+              "riderName": "関貴之",
+              "points": 96.82
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 8,
+          "postTime": "18:43",
+          "raceClass": "Ｓ級選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "岡本総",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 9R 4着・上がり9.8で上がり順位1.0位"
+            },
+            {
+              "carNo": 2,
+              "riderName": "佐々木則幸",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 10R 4着・上がり10.3で上がり順位1.0位"
+            },
+            {
+              "carNo": 3,
+              "riderName": "開坂秀明",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 7R 5着・上がり10.2で上がり順位2.0位"
+            },
+            {
+              "carNo": 7,
+              "riderName": "長尾拳太",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 6R 5着・上がり10.4で上がり順位2.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "岡本総",
+              "points": 108.03
+            },
+            {
+              "carNo": 2,
+              "riderName": "佐々木則幸",
+              "points": 99.91
+            },
+            {
+              "carNo": 3,
+              "riderName": "開坂秀明",
+              "points": 96.95
+            },
+            {
+              "carNo": 4,
+              "riderName": "緒方将樹",
+              "points": 104.85
+            },
+            {
+              "carNo": 5,
+              "riderName": "月森亮輔",
+              "points": 99.6
+            },
+            {
+              "carNo": 6,
+              "riderName": "柴田洋輔",
+              "points": 95.91
+            },
+            {
+              "carNo": 7,
+              "riderName": "長尾拳太",
+              "points": 105.95
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 10,
+          "postTime": "19:34",
+          "raceClass": "Ｓ級準決勝",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "高橋築",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 12R 7着・上がり9.9で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "高橋築",
+              "points": 109.52
+            },
+            {
+              "carNo": 2,
+              "riderName": "佐々木眞也",
+              "points": 111.7
+            },
+            {
+              "carNo": 3,
+              "riderName": "椎木尾拓哉",
+              "points": 107.24
+            },
+            {
+              "carNo": 4,
+              "riderName": "久田朔",
+              "points": 103.6
+            },
+            {
+              "carNo": 5,
+              "riderName": "木村皆斗",
+              "points": 110.17
+            },
+            {
+              "carNo": 6,
+              "riderName": "染谷幸喜",
+              "points": 98.32
+            },
+            {
+              "carNo": 7,
+              "riderName": "野中龍之介",
+              "points": 103.04
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 12,
+          "postTime": "20:30",
+          "raceClass": "Ｓ級準決勝",
+          "flaggedRiders": [
+            {
+              "carNo": 5,
+              "riderName": "渡部幸訓",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.0,
+              "basis": "12/10 12R 6着・上がり9.8で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "小原太樹",
+              "points": 112.07
+            },
+            {
+              "carNo": 2,
+              "riderName": "木暮安由",
+              "points": 102.92
+            },
+            {
+              "carNo": 3,
+              "riderName": "嵯峨昇喜郎",
+              "points": 105.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "加藤将武",
+              "points": 101.61
+            },
+            {
+              "carNo": 5,
+              "riderName": "渡部幸訓",
+              "points": 113.27
+            },
+            {
+              "carNo": 6,
+              "riderName": "中村嶺央",
+              "points": 95.27
+            },
+            {
+              "carNo": 7,
+              "riderName": "佐々木堅次",
+              "points": 98.64
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        }
+      ]
+    },
+    {
+      "venue": "nagoya",
+      "meeting": "F2 2日目",
+      "meetingNote": null,
+      "races": [
+        {
+          "raceNo": 1,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "岡田哲夫",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 1R 5着・上がり12.1で上がり順位1.0位"
+            },
+            {
+              "carNo": 3,
+              "riderName": "山本宏明",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 2R 6着・上がり12.3で上がり順位4.0位"
+            },
+            {
+              "carNo": 7,
+              "riderName": "菊池崇訓",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 4R 5着・上がり11.9で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "岡田哲夫",
+              "points": 68.52
+            },
+            {
+              "carNo": 2,
+              "riderName": "伊狩知人",
+              "points": 66.71
+            },
+            {
+              "carNo": 3,
+              "riderName": "山本宏明",
+              "points": 67.68
+            },
+            {
+              "carNo": 4,
+              "riderName": "桂馬将人",
+              "points": 69.2
+            },
+            {
+              "carNo": 5,
+              "riderName": "安本昇平",
+              "points": 73.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "大久保直也",
+              "points": 64.0
+            },
+            {
+              "carNo": 7,
+              "riderName": "菊池崇訓",
+              "points": 66.92
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 2,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "金田健一郎",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 5R 6着・上がり12.4で上がり順位3.5位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "金田健一郎",
+              "points": 69.7
+            },
+            {
+              "carNo": 2,
+              "riderName": "落合豊",
+              "points": 63.62
+            },
+            {
+              "carNo": 3,
+              "riderName": "檀雄二",
+              "points": 68.38
+            },
+            {
+              "carNo": 4,
+              "riderName": "小林大能",
+              "points": 66.52
+            },
+            {
+              "carNo": 5,
+              "riderName": "宮田龍一",
+              "points": 72.5
+            },
+            {
+              "carNo": 6,
+              "riderName": "清水広幸",
+              "points": 62.43
+            },
+            {
+              "carNo": 7,
+              "riderName": "亀井道佳",
+              "points": 69.11
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 3,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "水本博行",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 3R 5着・上がり12.5で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "水本博行",
+              "points": 74.2
+            },
+            {
+              "carNo": 2,
+              "riderName": "吉松賢二",
+              "points": 69.8
+            },
+            {
+              "carNo": 3,
+              "riderName": "桜井雄太",
+              "points": 76.66
+            },
+            {
+              "carNo": 4,
+              "riderName": "山村慮太",
+              "points": 76.58
+            },
+            {
+              "carNo": 5,
+              "riderName": "才迫勇馬",
+              "points": 78.41
+            },
+            {
+              "carNo": 6,
+              "riderName": "吉原友彦",
+              "points": 69.18
+            },
+            {
+              "carNo": 7,
+              "riderName": "作田悦章",
+              "points": 74.04
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 5,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 7,
+              "riderName": "廣田樹里",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 3R 4着・上がり12.4で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "佐藤和典",
+              "points": 75.85
+            },
+            {
+              "carNo": 2,
+              "riderName": "中川博文",
+              "points": 68.19
+            },
+            {
+              "carNo": 3,
+              "riderName": "白濱蓮",
+              "points": 70.07
+            },
+            {
+              "carNo": 4,
+              "riderName": "大村涼兼",
+              "points": 79.14
+            },
+            {
+              "carNo": 5,
+              "riderName": "山崎光展",
+              "points": 72.59
+            },
+            {
+              "carNo": 6,
+              "riderName": "竹田慎一",
+              "points": 68.0
+            },
+            {
+              "carNo": 7,
+              "riderName": "廣田樹里",
+              "points": 72.66
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 6,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 4,
+              "riderName": "飯島淳",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 8R 6着・上がり11.6で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "中川貴史",
+              "points": 81.8
+            },
+            {
+              "carNo": 2,
+              "riderName": "小山峻汰",
+              "points": 79.61
+            },
+            {
+              "carNo": 3,
+              "riderName": "竹内優也",
+              "points": 81.29
+            },
+            {
+              "carNo": 4,
+              "riderName": "飯島淳",
+              "points": 79.28
+            },
+            {
+              "carNo": 5,
+              "riderName": "山田幸司",
+              "points": 87.11
+            },
+            {
+              "carNo": 6,
+              "riderName": "牛田樹希斗",
+              "points": 78.58
+            },
+            {
+              "carNo": 7,
+              "riderName": "山田義彦",
+              "points": 89.33
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 7,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 5,
+              "riderName": "竹澤雅也",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 9R 5着・上がり12.3で上がり順位2.5位"
+            },
+            {
+              "carNo": 7,
+              "riderName": "横内裕人",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 8R 5着・上がり11.7で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "坂口卓士",
+              "points": 86.33
+            },
+            {
+              "carNo": 2,
+              "riderName": "松岡晋乃介",
+              "points": 83.43
+            },
+            {
+              "carNo": 3,
+              "riderName": "隅貴史",
+              "points": 86.75
+            },
+            {
+              "carNo": 4,
+              "riderName": "井田晶之",
+              "points": 82.75
+            },
+            {
+              "carNo": 5,
+              "riderName": "竹澤雅也",
+              "points": 78.8
+            },
+            {
+              "carNo": 6,
+              "riderName": "佐藤啓斗",
+              "points": 78.39
+            },
+            {
+              "carNo": 7,
+              "riderName": "横内裕人",
+              "points": 82.79
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 8,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "井上雄三",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 6R 4着・上がり11.7で上がり順位1.5位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "原田礼",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 6R 6着・上がり11.7で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "梶原大地",
+              "points": 86.86
+            },
+            {
+              "carNo": 2,
+              "riderName": "井上将志",
+              "points": 78.7
+            },
+            {
+              "carNo": 3,
+              "riderName": "井上雄三",
+              "points": 85.45
+            },
+            {
+              "carNo": 4,
+              "riderName": "原田礼",
+              "points": 84.56
+            },
+            {
+              "carNo": 5,
+              "riderName": "善利裕生",
+              "points": 81.21
+            },
+            {
+              "carNo": 6,
+              "riderName": "舘真成",
+              "points": 78.0
+            },
+            {
+              "carNo": 7,
+              "riderName": "河村章憲",
+              "points": 81.0
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 9,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 6,
+              "riderName": "宇根秀俊",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 7R 3着・上がり11.8で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "薦田将伍",
+              "points": 92.66
+            },
+            {
+              "carNo": 2,
+              "riderName": "松田大",
+              "points": 85.08
+            },
+            {
+              "carNo": 3,
+              "riderName": "小笠原一真",
+              "points": 91.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "近藤修康",
+              "points": 86.55
+            },
+            {
+              "carNo": 5,
+              "riderName": "森崎英登",
+              "points": 85.76
+            },
+            {
+              "carNo": 6,
+              "riderName": "宇根秀俊",
+              "points": 84.37
+            },
+            {
+              "carNo": 7,
+              "riderName": "丸山貴秀",
+              "points": 93.39
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 10,
+          "postTime": null,
+          "raceClass": null,
+          "flaggedRiders": [
+            {
+              "carNo": 5,
+              "riderName": "吉堂将規",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 11R 3着・上がり11.6で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "ライン未確認",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "鈴木薫",
+              "points": 97.0
+            },
+            {
+              "carNo": 2,
+              "riderName": "徳吉広紀",
+              "points": 84.28
+            },
+            {
+              "carNo": 3,
+              "riderName": "秋末蓮",
+              "points": 87.66
+            },
+            {
+              "carNo": 4,
+              "riderName": "小佐野文秀",
+              "points": 84.15
+            },
+            {
+              "carNo": 5,
+              "riderName": "吉堂将規",
+              "points": 93.38
+            },
+            {
+              "carNo": 6,
+              "riderName": "良永浩一",
+              "points": 80.33
+            },
+            {
+              "carNo": 7,
+              "riderName": "田中衛太",
+              "points": 86.62
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        }
+      ]
+    },
+    {
+      "venue": "小田原",
+      "meeting": "F1 2日目",
+      "meetingNote": null,
+      "races": [
+        {
+          "raceNo": 1,
+          "postTime": "8:50",
+          "raceClass": "Ａ級特一般",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "小室貴広",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 4R 5着・上がり10.7で上がり順位1.5位"
+            },
+            {
+              "carNo": 3,
+              "riderName": "井手尚治",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 3R 5着・上がり10.4で上がり順位3.0位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "勝俣亮",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 1R 6着・上がり10.3で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "2泉谷／4勝俣→3井手／5北野→1小室／6三浦／7宗景",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "小室貴広",
+              "points": 80.43
+            },
+            {
+              "carNo": 2,
+              "riderName": "泉谷直哉",
+              "points": 85.85
+            },
+            {
+              "carNo": 3,
+              "riderName": "井手尚治",
+              "points": 82.16
+            },
+            {
+              "carNo": 4,
+              "riderName": "勝俣亮",
+              "points": 80.71
+            },
+            {
+              "carNo": 5,
+              "riderName": "北野良栄",
+              "points": 82.74
+            },
+            {
+              "carNo": 6,
+              "riderName": "三浦靖",
+              "points": 79.38
+            },
+            {
+              "carNo": 7,
+              "riderName": "宗景祐樹",
+              "points": 80.33
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 2,
+          "postTime": "9:10",
+          "raceClass": "Ａ級特一般",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "河野淳吾",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 6.0,
+              "basis": "12/10 1R 7着・上がり10.1で上がり順位1.0位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "梅田加津也",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 2R 7着・上がり11.0で上がり順位2.5位"
+            },
+            {
+              "carNo": 5,
+              "riderName": "寺林正秋",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 4R 4着・上がり10.7で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "2山崎／3中村→7乾／4梅田→1河野／5寺林／6森川",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "河野淳吾",
+              "points": 81.11
+            },
+            {
+              "carNo": 2,
+              "riderName": "山崎司",
+              "points": 89.09
+            },
+            {
+              "carNo": 3,
+              "riderName": "中村美千隆",
+              "points": 80.39
+            },
+            {
+              "carNo": 4,
+              "riderName": "梅田加津也",
+              "points": 83.29
+            },
+            {
+              "carNo": 5,
+              "riderName": "寺林正秋",
+              "points": 83.9
+            },
+            {
+              "carNo": 6,
+              "riderName": "森川剛",
+              "points": 78.88
+            },
+            {
+              "carNo": 7,
+              "riderName": "乾庄平",
+              "points": 80.55
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 3,
+          "postTime": "9:31",
+          "raceClass": "Ａ級準決勝",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "上川直紀",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 5R 3着・上がり9.5で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "2上川→7小沼／4水谷→1藤原／5山口／6根藤→3落合",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "藤原誠",
+              "points": 93.75
+            },
+            {
+              "carNo": 2,
+              "riderName": "上川直紀",
+              "points": 94.75
+            },
+            {
+              "carNo": 3,
+              "riderName": "落合達彦",
+              "points": 86.55
+            },
+            {
+              "carNo": 4,
+              "riderName": "水谷亮太",
+              "points": 86.52
+            },
+            {
+              "carNo": 5,
+              "riderName": "山口慎吾",
+              "points": 84.14
+            },
+            {
+              "carNo": 6,
+              "riderName": "根藤浩二",
+              "points": 84.07
+            },
+            {
+              "carNo": 7,
+              "riderName": "小沼良",
+              "points": 88.81
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 4,
+          "postTime": "9:52",
+          "raceClass": "Ａ級準決勝",
+          "flaggedRiders": [
+            {
+              "carNo": 5,
+              "riderName": "伊藤大志",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 5R 6着・上がり10.0で上がり順位4.0位"
+            }
+          ],
+          "lineInfo": "1荻原→5伊藤／2古屋→6佐藤／3下岡→7原／4肥後",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "荻原寿嗣",
+              "points": 88.55
+            },
+            {
+              "carNo": 2,
+              "riderName": "古屋琢晶",
+              "points": 84.88
+            },
+            {
+              "carNo": 3,
+              "riderName": "下岡優季",
+              "points": 89.26
+            },
+            {
+              "carNo": 4,
+              "riderName": "肥後尚己",
+              "points": 86.54
+            },
+            {
+              "carNo": 5,
+              "riderName": "伊藤大志",
+              "points": 92.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "佐藤政利",
+              "points": 83.44
+            },
+            {
+              "carNo": 7,
+              "riderName": "原真司",
+              "points": 87.95
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 5,
+          "postTime": "10:13",
+          "raceClass": "Ａ級準決勝",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "野木義規",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 2R 3着・上がり10.9で上がり順位1.0位"
+            },
+            {
+              "carNo": 5,
+              "riderName": "大庭正紀",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 3R 4着・上がり10.2で上がり順位2.0位"
+            }
+          ],
+          "lineInfo": "1内山→4長田／5大庭／6中武→2白上／7宇佐見→3野木",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "内山雅貴",
+              "points": 95.8
+            },
+            {
+              "carNo": 2,
+              "riderName": "白上翔",
+              "points": 90.25
+            },
+            {
+              "carNo": 3,
+              "riderName": "野木義規",
+              "points": 84.75
+            },
+            {
+              "carNo": 4,
+              "riderName": "長田祐弥",
+              "points": 93.27
+            },
+            {
+              "carNo": 5,
+              "riderName": "大庭正紀",
+              "points": 85.88
+            },
+            {
+              "carNo": 6,
+              "riderName": "中武三四郎",
+              "points": 83.91
+            },
+            {
+              "carNo": 7,
+              "riderName": "宇佐見裕輝",
+              "points": 86.0
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 6,
+          "postTime": "10:34",
+          "raceClass": "ガールズ予選２",
+          "flaggedRiders": [
+            {
+              "carNo": 7,
+              "riderName": "中嶋里美",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 7R 4着・上がり10.4で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "下条未悠",
+              "points": 54.91
+            },
+            {
+              "carNo": 2,
+              "riderName": "岡村育子",
+              "points": 46.3
+            },
+            {
+              "carNo": 3,
+              "riderName": "林真奈美",
+              "points": 54.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "蛯原杏奈",
+              "points": 48.91
+            },
+            {
+              "carNo": 5,
+              "riderName": "篠崎新純",
+              "points": 51.37
+            },
+            {
+              "carNo": 6,
+              "riderName": "吉岡詩織",
+              "points": 54.37
+            },
+            {
+              "carNo": 7,
+              "riderName": "中嶋里美",
+              "points": 50.66
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 7,
+          "postTime": "10:55",
+          "raceClass": "ガールズ予選２",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "北津留千羽",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 7R 5着・上がり10.4で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "星野しほ",
+              "points": 47.95
+            },
+            {
+              "carNo": 2,
+              "riderName": "北津留千羽",
+              "points": 51.04
+            },
+            {
+              "carNo": 3,
+              "riderName": "野寺梓",
+              "points": 48.21
+            },
+            {
+              "carNo": 4,
+              "riderName": "畠山ひすい",
+              "points": 56.05
+            },
+            {
+              "carNo": 5,
+              "riderName": "細田愛未",
+              "points": 54.25
+            },
+            {
+              "carNo": 6,
+              "riderName": "布居光",
+              "points": 49.07
+            },
+            {
+              "carNo": 7,
+              "riderName": "高本美穂",
+              "points": 51.48
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        }
+      ]
+    },
+    {
+      "venue": "佐世保",
+      "meeting": "G3 2日目",
+      "meetingNote": null,
+      "races": [
+        {
+          "raceNo": 1,
+          "postTime": "11:05",
+          "raceClass": "Ｓ級選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "藤岡隆治",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 3R 7着・上がり11.6で上がり順位2.5位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "久木原洋",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 3R 6着・上がり11.6で上がり順位2.5位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "加倉正義",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 2R 9着・上がり11.6で上がり順位6.5位"
+            }
+          ],
+          "lineInfo": "1渡邉→7近藤／2上田→6加倉／5治田→4久木原／8森本→3藤岡",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "渡邉一成",
+              "points": 102.7
+            },
+            {
+              "carNo": 2,
+              "riderName": "上田尭弥",
+              "points": 96.63
+            },
+            {
+              "carNo": 3,
+              "riderName": "藤岡隆治",
+              "points": 98.8
+            },
+            {
+              "carNo": 4,
+              "riderName": "久木原洋",
+              "points": 101.83
+            },
+            {
+              "carNo": 5,
+              "riderName": "治田知也",
+              "points": 99.75
+            },
+            {
+              "carNo": 6,
+              "riderName": "加倉正義",
+              "points": 93.08
+            },
+            {
+              "carNo": 7,
+              "riderName": "近藤保",
+              "points": 102.0
+            },
+            {
+              "carNo": 8,
+              "riderName": "森本桂太郎",
+              "points": 94.69
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 2,
+          "postTime": "11:30",
+          "raceClass": "Ｓ級選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "佐伯亮輔",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 1R 6着・上がり11.5で上がり順位2.5位"
+            },
+            {
+              "carNo": 3,
+              "riderName": "新村穣",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 9R 8着・上がり11.6で上がり順位5.0位"
+            },
+            {
+              "carNo": 5,
+              "riderName": "田中勇二",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 10R 6着・上がり11.0で上がり順位2.5位"
+            },
+            {
+              "carNo": 7,
+              "riderName": "中村龍吉",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 11R 6着・上がり11.5で上がり順位2.5位"
+            },
+            {
+              "carNo": 8,
+              "riderName": "小榑佑弥",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 7R 5着・上がり11.3で上がり順位3.0位"
+            },
+            {
+              "carNo": 9,
+              "riderName": "岩本和也",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 6.5,
+              "basis": "12/10 7R 8着・上がり11.0で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "1佐伯→5田中／3新村→4花田／6伊藤→9岩本／7中村→2荻原／8小榑",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "佐伯亮輔",
+              "points": 97.81
+            },
+            {
+              "carNo": 2,
+              "riderName": "荻原尚人",
+              "points": 100.06
+            },
+            {
+              "carNo": 3,
+              "riderName": "新村穣",
+              "points": 100.85
+            },
+            {
+              "carNo": 4,
+              "riderName": "花田将司",
+              "points": 96.12
+            },
+            {
+              "carNo": 5,
+              "riderName": "田中勇二",
+              "points": 104.03
+            },
+            {
+              "carNo": 6,
+              "riderName": "伊藤稔真",
+              "points": 93.0
+            },
+            {
+              "carNo": 7,
+              "riderName": "中村龍吉",
+              "points": 99.26
+            },
+            {
+              "carNo": 8,
+              "riderName": "小榑佑弥",
+              "points": 93.37
+            },
+            {
+              "carNo": 9,
+              "riderName": "岩本和也",
+              "points": 96.83
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 3,
+          "postTime": "11:57",
+          "raceClass": "Ｓ級選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "古川宗行",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 6R 6着・上がり11.9で上がり順位3.0位"
+            },
+            {
+              "carNo": 5,
+              "riderName": "渡邉豪大",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.0,
+              "basis": "12/10 8R 7着・上がり11.3で上がり順位2.0位"
+            },
+            {
+              "carNo": 7,
+              "riderName": "鈴木裕",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.0,
+              "basis": "12/10 9R 9着・上がり11.5で上がり順位4.0位"
+            },
+            {
+              "carNo": 9,
+              "riderName": "吉田昌司",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 6.0,
+              "basis": "12/10 10R 7着・上がり10.9で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "3坂田→5渡邉／4村上→7鈴木／6竹澤／8上杉→2水谷／9吉田→1古川",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "古川宗行",
+              "points": 96.71
+            },
+            {
+              "carNo": 2,
+              "riderName": "水谷好宏",
+              "points": 97.62
+            },
+            {
+              "carNo": 3,
+              "riderName": "坂田康季",
+              "points": 100.17
+            },
+            {
+              "carNo": 4,
+              "riderName": "村上直久",
+              "points": 96.4
+            },
+            {
+              "carNo": 5,
+              "riderName": "渡邉豪大",
+              "points": 103.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "竹澤浩司",
+              "points": 91.23
+            },
+            {
+              "carNo": 7,
+              "riderName": "鈴木裕",
+              "points": 100.31
+            },
+            {
+              "carNo": 8,
+              "riderName": "上杉嘉槻",
+              "points": 94.42
+            },
+            {
+              "carNo": 9,
+              "riderName": "吉田昌司",
+              "points": 98.81
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 4,
+          "postTime": "12:25",
+          "raceClass": "Ｓ級選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "小柳智徳",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 6.0,
+              "basis": "12/10 4R 7着・上がり11.1で上がり順位1.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "島村匠",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 4R 9着・上がり11.5で上がり順位5.0位"
+            },
+            {
+              "carNo": 8,
+              "riderName": "吉田裕全",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 7.0,
+              "basis": "12/10 5R 9着・上がり11.8で上がり順位2.0位"
+            },
+            {
+              "carNo": 9,
+              "riderName": "掛水泰範",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 11R 7着・上がり11.6で上がり順位5.0位"
+            }
+          ],
+          "lineInfo": "1伊藤／2小柳→6島村／3久米→9掛水／4矢野→8吉田／7村上→5菱田",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "伊藤成紀",
+              "points": 95.08
+            },
+            {
+              "carNo": 2,
+              "riderName": "小柳智徳",
+              "points": 98.09
+            },
+            {
+              "carNo": 3,
+              "riderName": "久米康平",
+              "points": 100.08
+            },
+            {
+              "carNo": 4,
+              "riderName": "矢野昌彦",
+              "points": 94.63
+            },
+            {
+              "carNo": 5,
+              "riderName": "菱田浩二",
+              "points": 97.52
+            },
+            {
+              "carNo": 6,
+              "riderName": "島村匠",
+              "points": 93.75
+            },
+            {
+              "carNo": 7,
+              "riderName": "村上翔馬",
+              "points": 102.28
+            },
+            {
+              "carNo": 8,
+              "riderName": "吉田裕全",
+              "points": 94.0
+            },
+            {
+              "carNo": 9,
+              "riderName": "掛水泰範",
+              "points": 102.39
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 5,
+          "postTime": "12:53",
+          "raceClass": "Ｓ級選抜",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "林慶次郎",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 8R 8着・上がり11.5で上がり順位4.5位"
+            },
+            {
+              "carNo": 2,
+              "riderName": "柿本大貴",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 5R 7着・上がり12.0で上がり順位4.0位"
+            },
+            {
+              "carNo": 5,
+              "riderName": "佐藤大地",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.5,
+              "basis": "12/10 7R 7着・上がり11.0で上がり順位1.5位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "水谷良和",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 8R 9着・上がり11.5で上がり順位4.5位"
+            },
+            {
+              "carNo": 9,
+              "riderName": "梅崎隆介",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 4R 8着・上がり11.5で上がり順位5.0位"
+            }
+          ],
+          "lineInfo": "1林→9梅崎／2柿本→7磯田／3板垣→4齋藤／5佐藤→6水谷／8伊豆田",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "林慶次郎",
+              "points": 102.8
+            },
+            {
+              "carNo": 2,
+              "riderName": "柿本大貴",
+              "points": 95.0
+            },
+            {
+              "carNo": 3,
+              "riderName": "板垣昴",
+              "points": 98.28
+            },
+            {
+              "carNo": 4,
+              "riderName": "齋藤登志信",
+              "points": 94.9
+            },
+            {
+              "carNo": 5,
+              "riderName": "佐藤大地",
+              "points": 98.75
+            },
+            {
+              "carNo": 6,
+              "riderName": "水谷良和",
+              "points": 94.28
+            },
+            {
+              "carNo": 7,
+              "riderName": "磯田旭",
+              "points": 98.52
+            },
+            {
+              "carNo": 8,
+              "riderName": "伊豆田浩人",
+              "points": 94.53
+            },
+            {
+              "carNo": 9,
+              "riderName": "梅崎隆介",
+              "points": 97.8
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 7,
+          "postTime": "13:49",
+          "raceClass": "Ｓ級二予選",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "山口富生",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 8R 4着・上がり11.3で上がり順位2.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "岡光良",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 5R 5着・上がり11.6で上がり順位1.0位"
+            },
+            {
+              "carNo": 8,
+              "riderName": "西田将士",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 9R 4着・上がり11.3で上がり順位2.0位"
+            }
+          ],
+          "lineInfo": "1北津留→5佐藤／4尾方→3山口／6岡／7道場→2佐藤／8西田／9飯野",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "北津留翼",
+              "points": 110.58
+            },
+            {
+              "carNo": 2,
+              "riderName": "佐藤慎太郎",
+              "points": 111.0
+            },
+            {
+              "carNo": 3,
+              "riderName": "山口富生",
+              "points": 105.5
+            },
+            {
+              "carNo": 4,
+              "riderName": "尾方祐仁",
+              "points": 102.4
+            },
+            {
+              "carNo": 5,
+              "riderName": "佐藤幸治",
+              "points": 106.82
+            },
+            {
+              "carNo": 6,
+              "riderName": "岡光良",
+              "points": 95.41
+            },
+            {
+              "carNo": 7,
+              "riderName": "道場晃規",
+              "points": 109.13
+            },
+            {
+              "carNo": 8,
+              "riderName": "西田将士",
+              "points": 98.72
+            },
+            {
+              "carNo": 9,
+              "riderName": "飯野祐太",
+              "points": 107.58
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 9,
+          "postTime": "14:46",
+          "raceClass": "Ｓ級二予選",
+          "flaggedRiders": [
+            {
+              "carNo": 4,
+              "riderName": "平尾一晃",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 3R 3着・上がり11.5で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "1窓場→5藤井／3伊藤→4平尾／6大洞／7根田→2菅田→9須永／8瀬戸",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "窓場千加頼",
+              "points": 102.2
+            },
+            {
+              "carNo": 2,
+              "riderName": "菅田壱道",
+              "points": 115.29
+            },
+            {
+              "carNo": 3,
+              "riderName": "伊藤颯馬",
+              "points": 105.9
+            },
+            {
+              "carNo": 4,
+              "riderName": "平尾一晃",
+              "points": 100.28
+            },
+            {
+              "carNo": 5,
+              "riderName": "藤井栄二",
+              "points": 105.1
+            },
+            {
+              "carNo": 6,
+              "riderName": "大洞翔平",
+              "points": 95.7
+            },
+            {
+              "carNo": 7,
+              "riderName": "根田空史",
+              "points": 108.2
+            },
+            {
+              "carNo": 8,
+              "riderName": "瀬戸栄作",
+              "points": 96.73
+            },
+            {
+              "carNo": 9,
+              "riderName": "須永優太",
+              "points": 107.54
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 10,
+          "postTime": "15:16",
+          "raceClass": "Ｓ級二予選",
+          "flaggedRiders": [
+            {
+              "carNo": 5,
+              "riderName": "山田諒",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 1R 5着・上がり11.5で上がり順位2.5位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "松岡篤哉",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 4R 5着・上がり11.3で上がり順位2.0位"
+            }
+          ],
+          "lineInfo": "2寺沼→8宿口／3真鍋→7山形／5山田→6松岡／9嘉永→1井上→4瀬戸",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "井上昌己",
+              "points": 106.92
+            },
+            {
+              "carNo": 2,
+              "riderName": "寺沼拓摩",
+              "points": 103.95
+            },
+            {
+              "carNo": 3,
+              "riderName": "真鍋智寛",
+              "points": 103.44
+            },
+            {
+              "carNo": 4,
+              "riderName": "瀬戸晋作",
+              "points": 100.82
+            },
+            {
+              "carNo": 5,
+              "riderName": "山田諒",
+              "points": 101.84
+            },
+            {
+              "carNo": 6,
+              "riderName": "松岡篤哉",
+              "points": 98.91
+            },
+            {
+              "carNo": 7,
+              "riderName": "山形一気",
+              "points": 107.03
+            },
+            {
+              "carNo": 8,
+              "riderName": "宿口潤平",
+              "points": 100.67
+            },
+            {
+              "carNo": 9,
+              "riderName": "嘉永泰斗",
+              "points": 112.71
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 12,
+          "postTime": "16:25",
+          "raceClass": "Ｓ級二予選",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "筒井敦史",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 1R 4着・上がり11.2で上がり順位1.0位"
+            },
+            {
+              "carNo": 8,
+              "riderName": "鈴木伸之",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 6R 5着・上がり11.8で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "2栗山→8鈴木／4滝本→9横山／6畝木→3筒井／7山崎→5荒井→1阪本",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "阪本和也",
+              "points": 104.14
+            },
+            {
+              "carNo": 2,
+              "riderName": "栗山和樹",
+              "points": 103.84
+            },
+            {
+              "carNo": 3,
+              "riderName": "筒井敦史",
+              "points": 103.54
+            },
+            {
+              "carNo": 4,
+              "riderName": "滝本幸正",
+              "points": 98.81
+            },
+            {
+              "carNo": 5,
+              "riderName": "荒井崇博",
+              "points": 115.8
+            },
+            {
+              "carNo": 6,
+              "riderName": "畝木聖",
+              "points": 94.77
+            },
+            {
+              "carNo": 7,
+              "riderName": "山崎賢人",
+              "points": 113.83
+            },
+            {
+              "carNo": 8,
+              "riderName": "鈴木伸之",
+              "points": 97.69
+            },
+            {
+              "carNo": 9,
+              "riderName": "横山尚則",
+              "points": 105.61
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        }
+      ]
+    },
+    {
+      "venue": "西武園",
+      "meeting": "F1 3日目",
+      "meetingNote": null,
+      "races": [
+        {
+          "raceNo": 1,
+          "postTime": "20:49",
+          "raceClass": "Ａ級一般",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "内藤敦",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 4R 7着・上がり12.2で上がり順位4.5位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "赤井学",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 4R 6着・上がり12.0で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "林成人",
+              "points": 85.66
+            },
+            {
+              "carNo": 2,
+              "riderName": "内藤敦",
+              "points": 83.61
+            },
+            {
+              "carNo": 3,
+              "riderName": "本田拓也",
+              "points": 82.23
+            },
+            {
+              "carNo": 4,
+              "riderName": "赤井学",
+              "points": 80.84
+            },
+            {
+              "carNo": 5,
+              "riderName": "大関祐也",
+              "points": 80.16
+            },
+            {
+              "carNo": 6,
+              "riderName": "平山優太",
+              "points": 80.03
+            },
+            {
+              "carNo": 7,
+              "riderName": "矢内良和",
+              "points": 78.14
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 2,
+          "postTime": "21:13",
+          "raceClass": "Ａ級一般",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "竹内真一",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.5,
+              "basis": "12/10 3R 6着・上がり12.2で上がり順位2.5位"
+            },
+            {
+              "carNo": 3,
+              "riderName": "金子周一郎",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.0,
+              "basis": "12/10 2R 6着・上がり12.2で上がり順位1.0位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "吉成貴博",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.0,
+              "basis": "12/10 2R 7着・上がり12.4で上がり順位2.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "小坂敏之",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 3R 5着・上がり12.0で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "竹内真一",
+              "points": 84.5
+            },
+            {
+              "carNo": 2,
+              "riderName": "奥出良",
+              "points": 83.78
+            },
+            {
+              "carNo": 3,
+              "riderName": "金子周一郎",
+              "points": 81.95
+            },
+            {
+              "carNo": 4,
+              "riderName": "吉成貴博",
+              "points": 81.1
+            },
+            {
+              "carNo": 5,
+              "riderName": "片折勇輝",
+              "points": 81.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "小坂敏之",
+              "points": 80.55
+            },
+            {
+              "carNo": 7,
+              "riderName": "細沼健治",
+              "points": 78.0
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 3,
+          "postTime": "21:37",
+          "raceClass": "Ａ級一般",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "藤田竜矢",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 4R 5着・上がり12.1で上がり順位3.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "佐野恭太",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 1R 5着・上がり12.6で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "藤田竜矢",
+              "points": 86.69
+            },
+            {
+              "carNo": 2,
+              "riderName": "貝原涼太",
+              "points": 85.5
+            },
+            {
+              "carNo": 3,
+              "riderName": "樋口瑛土",
+              "points": 84.33
+            },
+            {
+              "carNo": 4,
+              "riderName": "大崎智久",
+              "points": 82.7
+            },
+            {
+              "carNo": 5,
+              "riderName": "栗田雄矢",
+              "points": 82.0
+            },
+            {
+              "carNo": 6,
+              "riderName": "佐野恭太",
+              "points": 80.8
+            },
+            {
+              "carNo": 7,
+              "riderName": "鈴木豪",
+              "points": 78.9
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 4,
+          "postTime": "22:01",
+          "raceClass": "Ａ級特選",
+          "flaggedRiders": [
+            {
+              "carNo": 2,
+              "riderName": "大瀬戸潤一郎",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 7R 3着・上がり12.2で上がり順位1.0位"
+            },
+            {
+              "carNo": 6,
+              "riderName": "小西涼太",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 5.0,
+              "basis": "12/10 5R 6着・上がり11.7で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "寺師幸成",
+              "points": 88.77
+            },
+            {
+              "carNo": 2,
+              "riderName": "大瀬戸潤一郎",
+              "points": 88.57
+            },
+            {
+              "carNo": 3,
+              "riderName": "池田浩士",
+              "points": 87.0
+            },
+            {
+              "carNo": 4,
+              "riderName": "細川貴史",
+              "points": 86.22
+            },
+            {
+              "carNo": 5,
+              "riderName": "大高彰馬",
+              "points": 85.83
+            },
+            {
+              "carNo": 6,
+              "riderName": "小西涼太",
+              "points": 83.38
+            },
+            {
+              "carNo": 7,
+              "riderName": "栗林巧",
+              "points": 81.66
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 5,
+          "postTime": "22:27",
+          "raceClass": "Ａ級特選",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "三ッ井武",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 6R 5着・上がり12.5で上がり順位2.5位"
+            },
+            {
+              "carNo": 4,
+              "riderName": "坂本晃輝",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 5R 4着・上がり11.9で上がり順位2.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "飯田憲司",
+              "points": 89.76
+            },
+            {
+              "carNo": 2,
+              "riderName": "徳永泰粋",
+              "points": 88.52
+            },
+            {
+              "carNo": 3,
+              "riderName": "三ッ井武",
+              "points": 88.23
+            },
+            {
+              "carNo": 4,
+              "riderName": "坂本晃輝",
+              "points": 87.27
+            },
+            {
+              "carNo": 5,
+              "riderName": "芳野匠",
+              "points": 84.58
+            },
+            {
+              "carNo": 6,
+              "riderName": "田頭寛之",
+              "points": 82.95
+            },
+            {
+              "carNo": 7,
+              "riderName": "武田良太",
+              "points": 82.23
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 6,
+          "postTime": "22:54",
+          "raceClass": "Ａ級特選",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "柳谷崇",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 6R 3着・上がり12.3で上がり順位1.0位"
+            },
+            {
+              "carNo": 7,
+              "riderName": "秋葉大輔",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 4R 4着・上がり12.0で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "柳谷崇",
+              "points": 90.5
+            },
+            {
+              "carNo": 2,
+              "riderName": "吉田晏生",
+              "points": 87.77
+            },
+            {
+              "carNo": 3,
+              "riderName": "魚屋周成",
+              "points": 87.09
+            },
+            {
+              "carNo": 4,
+              "riderName": "四元慎也",
+              "points": 85.45
+            },
+            {
+              "carNo": 5,
+              "riderName": "須藤直道",
+              "points": 84.68
+            },
+            {
+              "carNo": 6,
+              "riderName": "三木健正",
+              "points": 84.16
+            },
+            {
+              "carNo": 7,
+              "riderName": "秋葉大輔",
+              "points": 83.09
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        }
+      ]
+    },
+    {
+      "venue": "豊橋",
+      "meeting": "F1 3日目",
+      "meetingNote": null,
+      "races": [
+        {
+          "raceNo": 1,
+          "postTime": "20:57",
+          "raceClass": "Ｌ級戦ガ一般",
+          "flaggedRiders": [
+            {
+              "carNo": 6,
+              "riderName": "佐藤乃愛",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.0,
+              "basis": "12/10 1R 6着・上がり12.8で上がり順位4.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "宇野紅音",
+              "points": 52.7
+            },
+            {
+              "carNo": 2,
+              "riderName": "石井貴子",
+              "points": 51.5
+            },
+            {
+              "carNo": 3,
+              "riderName": "佐々木綾",
+              "points": 50.08
+            },
+            {
+              "carNo": 4,
+              "riderName": "青木美優",
+              "points": 48.47
+            },
+            {
+              "carNo": 5,
+              "riderName": "佐伯智恵",
+              "points": 48.36
+            },
+            {
+              "carNo": 6,
+              "riderName": "佐藤乃愛",
+              "points": 47.66
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 2,
+          "postTime": "21:21",
+          "raceClass": "Ａ級戦特一般",
+          "flaggedRiders": [
+            {
+              "carNo": 3,
+              "riderName": "岡崎祥伍",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.5,
+              "basis": "12/10 4R 6着・上がり11.6で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "添田龍児",
+              "points": 85.0
+            },
+            {
+              "carNo": 2,
+              "riderName": "薮謙治",
+              "points": 84.19
+            },
+            {
+              "carNo": 3,
+              "riderName": "岡崎祥伍",
+              "points": 83.33
+            },
+            {
+              "carNo": 4,
+              "riderName": "小川将人",
+              "points": 82.93
+            },
+            {
+              "carNo": 5,
+              "riderName": "渡会啓介",
+              "points": 82.87
+            },
+            {
+              "carNo": 6,
+              "riderName": "堺文人",
+              "points": 82.33
+            },
+            {
+              "carNo": 7,
+              "riderName": "佐野洋継",
+              "points": 79.84
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 3,
+          "postTime": "21:45",
+          "raceClass": "Ａ級戦特一般",
+          "flaggedRiders": [
+            {
+              "carNo": 1,
+              "riderName": "渡邊健",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 6.0,
+              "basis": "12/10 6R 7着・上がり12.0で上がり順位1.0位"
+            },
+            {
+              "carNo": 2,
+              "riderName": "舛井幹雄",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 4R 4着・上がり11.6で上がり順位1.5位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "渡邊健",
+              "points": 85.66
+            },
+            {
+              "carNo": 2,
+              "riderName": "舛井幹雄",
+              "points": 84.8
+            },
+            {
+              "carNo": 3,
+              "riderName": "西本直大",
+              "points": 83.26
+            },
+            {
+              "carNo": 4,
+              "riderName": "有賀高士",
+              "points": 82.6
+            },
+            {
+              "carNo": 5,
+              "riderName": "神山尚",
+              "points": 81.33
+            },
+            {
+              "carNo": 6,
+              "riderName": "鈴木孝征",
+              "points": 78.91
+            },
+            {
+              "carNo": 7,
+              "riderName": "篠崎高志",
+              "points": 78.13
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 4,
+          "postTime": "22:09",
+          "raceClass": "Ａ級戦特",
+          "flaggedRiders": [
+            {
+              "carNo": 4,
+              "riderName": "菊谷信一",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 4.0,
+              "basis": "12/10 5R 5着・上がり11.6で上がり順位1.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "中野雄喜",
+              "points": 91.9
+            },
+            {
+              "carNo": 2,
+              "riderName": "川越宏臣",
+              "points": 87.61
+            },
+            {
+              "carNo": 3,
+              "riderName": "鈴木良太",
+              "points": 86.41
+            },
+            {
+              "carNo": 4,
+              "riderName": "菊谷信一",
+              "points": 86.33
+            },
+            {
+              "carNo": 5,
+              "riderName": "江連和洋",
+              "points": 85.2
+            },
+            {
+              "carNo": 6,
+              "riderName": "佐々木祐太",
+              "points": 79.05
+            },
+            {
+              "carNo": 7,
+              "riderName": "大泉英則",
+              "points": 78.52
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        },
+        {
+          "raceNo": 5,
+          "postTime": "22:36",
+          "raceClass": "Ａ級戦特",
+          "flaggedRiders": [
+            {
+              "carNo": 6,
+              "riderName": "山田隼司",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 2.5,
+              "basis": "12/10 6R 6着・上がり12.3で上がり順位3.5位"
+            },
+            {
+              "carNo": 7,
+              "riderName": "井上嵩",
+              "flagType": "kakure",
+              "flagLabel": "隠れ好調",
+              "flagValue": 3.0,
+              "basis": "12/10 5R 6着・上がり11.7で上がり順位3.0位"
+            }
+          ],
+          "lineInfo": "単騎中心（ライン未確定）",
+          "entrants": [
+            {
+              "carNo": 1,
+              "riderName": "飯田辰哉",
+              "points": 93.57
+            },
+            {
+              "carNo": 2,
+              "riderName": "菊地圭",
+              "points": 92.33
+            },
+            {
+              "carNo": 3,
+              "riderName": "平根優大",
+              "points": 91.28
+            },
+            {
+              "carNo": 4,
+              "riderName": "布居大地",
+              "points": 87.9
+            },
+            {
+              "carNo": 5,
+              "riderName": "渡邉直弥",
+              "points": 85.29
+            },
+            {
+              "carNo": 6,
+              "riderName": "山田隼司",
+              "points": 82.17
+            },
+            {
+              "carNo": 7,
+              "riderName": "井上嵩",
+              "points": 78.95
+            }
+          ],
+          "reason": null,
+          "cautions": [],
+          "resultNote": null,
+          "riderMemoNote": null
+        }
+      ]
+    }
+  ],
+  "notices": [
+    "マル試作（有識者版との突き合わせ用）。フラグ計算はKドリームス結果の上がりタイムに基づく。"
+  ],
+  "unconfirmed": []
+}
