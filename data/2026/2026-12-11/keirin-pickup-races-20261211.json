@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T07:40:37+09:00",
+  "generatedAt": "2026-12-11T07:46:32+09:00",
   "dataType": "keirin-pickup-races",
   "venues": [
     {
@@ -845,14 +845,14 @@
       ]
     },
     {
-      "venue": "nagoya",
+      "venue": "名古屋",
       "meeting": "F2 2日目",
       "meetingNote": null,
       "races": [
         {
           "raceNo": 1,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "11:17",
+          "raceClass": "チャレンジ一般",
           "flaggedRiders": [
             {
               "carNo": 1,
@@ -879,7 +879,7 @@
               "basis": "12/10 4R 5着・上がり11.9で上がり順位1.5位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "1岡田／2伊狩／4桂馬／5安本→3山本／6大久保／7菊池",
           "entrants": [
             {
               "carNo": 1,
@@ -924,8 +924,8 @@
         },
         {
           "raceNo": 2,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "11:43",
+          "raceClass": "チャレンジ一般",
           "flaggedRiders": [
             {
               "carNo": 1,
@@ -936,7 +936,7 @@
               "basis": "12/10 5R 6着・上がり12.4で上がり順位3.5位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "2落合／3檀→6清水／4小林／5宮田→1金田／7亀井",
           "entrants": [
             {
               "carNo": 1,
@@ -981,8 +981,8 @@
         },
         {
           "raceNo": 3,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "12:11",
+          "raceClass": "チャレンジ準決勝",
           "flaggedRiders": [
             {
               "carNo": 1,
@@ -993,7 +993,7 @@
               "basis": "12/10 3R 5着・上がり12.5で上がり順位3.0位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "2吉松／3桜井→4山村／5才迫→1水本／6吉原／7作田",
           "entrants": [
             {
               "carNo": 1,
@@ -1038,8 +1038,8 @@
         },
         {
           "raceNo": 5,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "13:07",
+          "raceClass": "チャレンジ準決勝",
           "flaggedRiders": [
             {
               "carNo": 7,
@@ -1050,7 +1050,7 @@
               "basis": "12/10 3R 4着・上がり12.4で上がり順位1.0位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "3白濱→7廣田／4大村→1佐藤／5山崎→2中川／6竹田",
           "entrants": [
             {
               "carNo": 1,
@@ -1095,8 +1095,8 @@
         },
         {
           "raceNo": 6,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "13:35",
+          "raceClass": "特一般",
           "flaggedRiders": [
             {
               "carNo": 4,
@@ -1107,7 +1107,7 @@
               "basis": "12/10 8R 6着・上がり11.6で上がり順位1.5位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "2小山／3竹内→5山田／4飯島／6牛田→1中川／7山田",
           "entrants": [
             {
               "carNo": 1,
@@ -1152,8 +1152,8 @@
         },
         {
           "raceNo": 7,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "14:03",
+          "raceClass": "特一般",
           "flaggedRiders": [
             {
               "carNo": 5,
@@ -1172,7 +1172,7 @@
               "basis": "12/10 8R 5着・上がり11.7で上がり順位3.0位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "1坂口／2松岡→4井田／5竹澤／6佐藤／7横内→3隅",
           "entrants": [
             {
               "carNo": 1,
@@ -1217,8 +1217,8 @@
         },
         {
           "raceNo": 8,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "14:31",
+          "raceClass": "特一般",
           "flaggedRiders": [
             {
               "carNo": 3,
@@ -1237,7 +1237,7 @@
               "basis": "12/10 6R 6着・上がり11.7で上がり順位1.5位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "1梶原→4原田／2井上／5善利→7河村／6舘→3井上",
           "entrants": [
             {
               "carNo": 1,
@@ -1282,8 +1282,8 @@
         },
         {
           "raceNo": 9,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "15:01",
+          "raceClass": "準決勝",
           "flaggedRiders": [
             {
               "carNo": 6,
@@ -1294,7 +1294,7 @@
               "basis": "12/10 7R 3着・上がり11.8で上がり順位1.0位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "1薦田→6宇根／3小笠原→7丸山／4近藤／5森崎→2松田",
           "entrants": [
             {
               "carNo": 1,
@@ -1339,8 +1339,8 @@
         },
         {
           "raceNo": 10,
-          "postTime": null,
-          "raceClass": null,
+          "postTime": "15:31",
+          "raceClass": "準決勝",
           "flaggedRiders": [
             {
               "carNo": 5,
@@ -1351,7 +1351,7 @@
               "basis": "12/10 11R 3着・上がり11.6で上がり順位1.0位"
             }
           ],
-          "lineInfo": "ライン未確認",
+          "lineInfo": "1鈴木→4小佐野／3秋末→5吉堂／6良永／7田中→2徳吉",
           "entrants": [
             {
               "carNo": 1,

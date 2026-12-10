@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T07:40:37+09:00",
+  "generatedAt": "2026-12-11T07:46:32+09:00",
   "dataType": "keirin-pickup-riders",
   "venues": [
     {
@@ -694,7 +694,7 @@
       "notes": []
     },
     {
-      "venue": "nagoya",
+      "venue": "名古屋",
       "meeting": "F2 2日目",
       "races": [
         {
@@ -708,7 +708,7 @@
               "flagValue": 4.0,
               "prevRaceNo": 1,
               "prevFinish": 5,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1岡田／2伊狩／4桂馬／5安本→3山本／6大久保／7菊池",
               "riderMemo": null
             },
             {
@@ -719,7 +719,7 @@
               "flagValue": 2.0,
               "prevRaceNo": 2,
               "prevFinish": 6,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1岡田／2伊狩／4桂馬／5安本→3山本／6大久保／7菊池",
               "riderMemo": null
             },
             {
@@ -730,7 +730,7 @@
               "flagValue": 3.5,
               "prevRaceNo": 4,
               "prevFinish": 5,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1岡田／2伊狩／4桂馬／5安本→3山本／6大久保／7菊池",
               "riderMemo": null
             }
           ]
@@ -746,7 +746,7 @@
               "flagValue": 2.5,
               "prevRaceNo": 5,
               "prevFinish": 6,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2落合／3檀→6清水／4小林／5宮田→1金田／7亀井",
               "riderMemo": null
             },
             {
@@ -757,7 +757,7 @@
               "flagValue": -2.0,
               "prevRaceNo": 5,
               "prevFinish": 5,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2落合／3檀→6清水／4小林／5宮田→1金田／7亀井",
               "riderMemo": null
             }
           ]
@@ -773,7 +773,7 @@
               "flagValue": 2.0,
               "prevRaceNo": 3,
               "prevFinish": 5,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2吉松／3桜井→4山村／5才迫→1水本／6吉原／7作田",
               "riderMemo": null
             },
             {
@@ -784,7 +784,7 @@
               "flagValue": -3.0,
               "prevRaceNo": 2,
               "prevFinish": 4,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2吉松／3桜井→4山村／5才迫→1水本／6吉原／7作田",
               "riderMemo": null
             },
             {
@@ -795,7 +795,7 @@
               "flagValue": -3.5,
               "prevRaceNo": 3,
               "prevFinish": 3,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2吉松／3桜井→4山村／5才迫→1水本／6吉原／7作田",
               "riderMemo": null
             }
           ]
@@ -811,7 +811,7 @@
               "flagValue": -2.5,
               "prevRaceNo": 1,
               "prevFinish": 2,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2早川→6齋藤／3牧田→4櫻川／7冨倉→1山中→5滝川",
               "riderMemo": null
             },
             {
@@ -822,7 +822,7 @@
               "flagValue": -3.5,
               "prevRaceNo": 4,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2早川→6齋藤／3牧田→4櫻川／7冨倉→1山中→5滝川",
               "riderMemo": null
             }
           ]
@@ -838,7 +838,7 @@
               "flagValue": -2.0,
               "prevRaceNo": 3,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "3白濱→7廣田／4大村→1佐藤／5山崎→2中川／6竹田",
               "riderMemo": null
             },
             {
@@ -849,7 +849,7 @@
               "flagValue": -3.5,
               "prevRaceNo": 1,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "3白濱→7廣田／4大村→1佐藤／5山崎→2中川／6竹田",
               "riderMemo": null
             },
             {
@@ -860,7 +860,7 @@
               "flagValue": 3.0,
               "prevRaceNo": 3,
               "prevFinish": 4,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "3白濱→7廣田／4大村→1佐藤／5山崎→2中川／6竹田",
               "riderMemo": null
             }
           ]
@@ -876,7 +876,7 @@
               "flagValue": 4.5,
               "prevRaceNo": 8,
               "prevFinish": 6,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "2小山／3竹内→5山田／4飯島／6牛田→1中川／7山田",
               "riderMemo": null
             }
           ]
@@ -892,7 +892,7 @@
               "flagValue": -2.0,
               "prevRaceNo": 9,
               "prevFinish": 3,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1坂口／2松岡→4井田／5竹澤／6佐藤／7横内→3隅",
               "riderMemo": null
             },
             {
@@ -903,7 +903,7 @@
               "flagValue": 2.5,
               "prevRaceNo": 9,
               "prevFinish": 5,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1坂口／2松岡→4井田／5竹澤／6佐藤／7横内→3隅",
               "riderMemo": null
             },
             {
@@ -914,7 +914,7 @@
               "flagValue": 2.0,
               "prevRaceNo": 8,
               "prevFinish": 5,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1坂口／2松岡→4井田／5竹澤／6佐藤／7横内→3隅",
               "riderMemo": null
             }
           ]
@@ -930,7 +930,7 @@
               "flagValue": 2.5,
               "prevRaceNo": 6,
               "prevFinish": 4,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1梶原→4原田／2井上／5善利→7河村／6舘→3井上",
               "riderMemo": null
             },
             {
@@ -941,7 +941,7 @@
               "flagValue": 4.5,
               "prevRaceNo": 6,
               "prevFinish": 6,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1梶原→4原田／2井上／5善利→7河村／6舘→3井上",
               "riderMemo": null
             }
           ]
@@ -957,7 +957,7 @@
               "flagValue": -3.0,
               "prevRaceNo": 9,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1薦田→6宇根／3小笠原→7丸山／4近藤／5森崎→2松田",
               "riderMemo": null
             },
             {
@@ -968,7 +968,7 @@
               "flagValue": -3.5,
               "prevRaceNo": 6,
               "prevFinish": 3,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1薦田→6宇根／3小笠原→7丸山／4近藤／5森崎→2松田",
               "riderMemo": null
             },
             {
@@ -979,7 +979,7 @@
               "flagValue": 2.0,
               "prevRaceNo": 7,
               "prevFinish": 3,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1薦田→6宇根／3小笠原→7丸山／4近藤／5森崎→2松田",
               "riderMemo": null
             }
           ]
@@ -995,7 +995,7 @@
               "flagValue": -2.5,
               "prevRaceNo": 11,
               "prevFinish": 2,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1鈴木→4小佐野／3秋末→5吉堂／6良永／7田中→2徳吉",
               "riderMemo": null
             },
             {
@@ -1006,7 +1006,7 @@
               "flagValue": -5.0,
               "prevRaceNo": 8,
               "prevFinish": 2,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1鈴木→4小佐野／3秋末→5吉堂／6良永／7田中→2徳吉",
               "riderMemo": null
             },
             {
@@ -1017,7 +1017,7 @@
               "flagValue": 2.0,
               "prevRaceNo": 11,
               "prevFinish": 3,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1鈴木→4小佐野／3秋末→5吉堂／6良永／7田中→2徳吉",
               "riderMemo": null
             },
             {
@@ -1028,7 +1028,7 @@
               "flagValue": -3.0,
               "prevRaceNo": 7,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1鈴木→4小佐野／3秋末→5吉堂／6良永／7田中→2徳吉",
               "riderMemo": null
             }
           ]
@@ -1044,7 +1044,7 @@
               "flagValue": -2.5,
               "prevRaceNo": 10,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1内藤→5疋田／3増田／4鳥越／6石井／7今野→2表原",
               "riderMemo": null
             },
             {
@@ -1055,7 +1055,7 @@
               "flagValue": -3.5,
               "prevRaceNo": 6,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1内藤→5疋田／3増田／4鳥越／6石井／7今野→2表原",
               "riderMemo": null
             },
             {
@@ -1066,7 +1066,7 @@
               "flagValue": -4.5,
               "prevRaceNo": 8,
               "prevFinish": 1,
-              "lineInfo": "ライン未確認",
+              "lineInfo": "1内藤→5疋田／3増田／4鳥越／6石井／7今野→2表原",
               "riderMemo": null
             }
           ]

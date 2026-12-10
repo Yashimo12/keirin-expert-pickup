@@ -1,134 +1,134 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-11T07:44:26+09:00",
-  "latest": "2026-12-11",
-  "entries": [
-    {
-      "date": "2026-11-27",
-      "v": "202611271127",
-      "files": {
-        "riders": "data/2026/2026-11-27/keirin-pickup-20261127.json",
-        "races": "data/2026/2026-11-27/keirin-pickup-races-20261127.json"
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "v": "202611281740",
-      "files": {
-        "riders": "data/2026/2026-11-28/keirin-pickup-20261128.json",
-        "races": "data/2026/2026-11-28/keirin-pickup-races-20261128.json"
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "v": "202611290743",
-      "source": "maru",
-      "files": {
-        "riders": "data/2026/2026-11-29/keirin-pickup-20261129.json",
-        "races": "data/2026/2026-11-29/keirin-pickup-races-20261129.json"
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "v": "202611301140",
-      "files": {
-        "riders": "data/2026/2026-11-30/keirin-pickup-20261130.json",
-        "races": "data/2026/2026-11-30/keirin-pickup-races-20261130.json"
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "v": "202612010946",
-      "files": {
-        "riders": "data/2026/2026-12-01/keirin-pickup-20261201.json",
-        "races": "data/2026/2026-12-01/keirin-pickup-races-20261201.json"
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "v": "202612020901",
-      "files": {
-        "riders": "data/2026/2026-12-02/keirin-pickup-20261202.json",
-        "races": "data/2026/2026-12-02/keirin-pickup-races-20261202.json"
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "v": "202612030743",
-      "files": {
-        "riders": "data/2026/2026-12-03/keirin-pickup-20261203.json",
-        "races": "data/2026/2026-12-03/keirin-pickup-races-20261203.json"
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "v": "202612040745",
-      "source": "maru",
-      "files": {
-        "riders": "data/2026/2026-12-04/keirin-pickup-20261204.json",
-        "races": "data/2026/2026-12-04/keirin-pickup-races-20261204.json"
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "v": "202612050837",
-      "files": {
-        "riders": "data/2026/2026-12-05/keirin-pickup-20261205.json",
-        "races": "data/2026/2026-12-05/keirin-pickup-races-20261205.json"
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "v": "202612060746",
-      "source": "maru",
-      "files": {
-        "riders": "data/2026/2026-12-06/keirin-pickup-20261206.json",
-        "races": "data/2026/2026-12-06/keirin-pickup-races-20261206.json"
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "v": "202612070743",
-      "files": {
-        "riders": "data/2026/2026-12-07/keirin-pickup-20261207.json",
-        "races": "data/2026/2026-12-07/keirin-pickup-races-20261207.json"
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "v": "202612080742",
-      "files": {
-        "riders": "data/2026/2026-12-08/keirin-pickup-20261208.json",
-        "races": "data/2026/2026-12-08/keirin-pickup-races-20261208.json"
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "v": "202612090746",
-      "source": "maru",
-      "files": {
-        "riders": "data/2026/2026-12-09/keirin-pickup-20261209.json",
-        "races": "data/2026/2026-12-09/keirin-pickup-races-20261209.json"
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "v": "202612100743",
-      "source": "maru",
-      "files": {
-        "riders": "data/2026/2026-12-10/keirin-pickup-20261210.json",
-        "races": "data/2026/2026-12-10/keirin-pickup-races-20261210.json"
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "v": "202612110744",
-      "source": "maru",
-      "files": {
-        "riders": "data/2026/2026-12-11/keirin-pickup-20261211.json",
-        "races": "data/2026/2026-12-11/keirin-pickup-races-20261211.json"
-      }
-    }
-  ],
-  "v": "202612110744"
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-11T07:50:15+09:00",
+ "latest": "2026-12-11",
+ "entries": [
+  {
+   "date": "2026-11-27",
+   "v": "202611271127",
+   "files": {
+    "riders": "data/2026/2026-11-27/keirin-pickup-20261127.json",
+    "races": "data/2026/2026-11-27/keirin-pickup-races-20261127.json"
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "v": "202611281740",
+   "files": {
+    "riders": "data/2026/2026-11-28/keirin-pickup-20261128.json",
+    "races": "data/2026/2026-11-28/keirin-pickup-races-20261128.json"
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "v": "202611290743",
+   "source": "maru",
+   "files": {
+    "riders": "data/2026/2026-11-29/keirin-pickup-20261129.json",
+    "races": "data/2026/2026-11-29/keirin-pickup-races-20261129.json"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "v": "202611301140",
+   "files": {
+    "riders": "data/2026/2026-11-30/keirin-pickup-20261130.json",
+    "races": "data/2026/2026-11-30/keirin-pickup-races-20261130.json"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "v": "202612010946",
+   "files": {
+    "riders": "data/2026/2026-12-01/keirin-pickup-20261201.json",
+    "races": "data/2026/2026-12-01/keirin-pickup-races-20261201.json"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "v": "202612020901",
+   "files": {
+    "riders": "data/2026/2026-12-02/keirin-pickup-20261202.json",
+    "races": "data/2026/2026-12-02/keirin-pickup-races-20261202.json"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "v": "202612030743",
+   "files": {
+    "riders": "data/2026/2026-12-03/keirin-pickup-20261203.json",
+    "races": "data/2026/2026-12-03/keirin-pickup-races-20261203.json"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "v": "202612040745",
+   "source": "maru",
+   "files": {
+    "riders": "data/2026/2026-12-04/keirin-pickup-20261204.json",
+    "races": "data/2026/2026-12-04/keirin-pickup-races-20261204.json"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "v": "202612050837",
+   "files": {
+    "riders": "data/2026/2026-12-05/keirin-pickup-20261205.json",
+    "races": "data/2026/2026-12-05/keirin-pickup-races-20261205.json"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "v": "202612060746",
+   "source": "maru",
+   "files": {
+    "riders": "data/2026/2026-12-06/keirin-pickup-20261206.json",
+    "races": "data/2026/2026-12-06/keirin-pickup-races-20261206.json"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "v": "202612070743",
+   "files": {
+    "riders": "data/2026/2026-12-07/keirin-pickup-20261207.json",
+    "races": "data/2026/2026-12-07/keirin-pickup-races-20261207.json"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "v": "202612080742",
+   "files": {
+    "riders": "data/2026/2026-12-08/keirin-pickup-20261208.json",
+    "races": "data/2026/2026-12-08/keirin-pickup-races-20261208.json"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "v": "202612090746",
+   "source": "maru",
+   "files": {
+    "riders": "data/2026/2026-12-09/keirin-pickup-20261209.json",
+    "races": "data/2026/2026-12-09/keirin-pickup-races-20261209.json"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "v": "202612100743",
+   "source": "maru",
+   "files": {
+    "riders": "data/2026/2026-12-10/keirin-pickup-20261210.json",
+    "races": "data/2026/2026-12-10/keirin-pickup-races-20261210.json"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "v": "202612110750",
+   "source": "maru",
+   "files": {
+    "riders": "data/2026/2026-12-11/keirin-pickup-20261211.json",
+    "races": "data/2026/2026-12-11/keirin-pickup-races-20261211.json"
+   }
+  }
+ ],
+ "v": "202612110744"
 }
