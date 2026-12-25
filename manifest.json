@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T07:46:46+09:00",
-  "latest": "2026-12-24",
+  "updatedAt": "2026-12-26T07:44:51+09:00",
+  "latest": "2026-12-26",
   "entries": [
     {
       "date": "2026-11-27",
@@ -244,6 +244,15 @@
       "files": {
         "riders": "data/2026/2026-12-24/keirin-pickup-20261224.json",
         "races": "data/2026/2026-12-24/keirin-pickup-races-20261224.json"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "v": "202612260744",
+      "source": "maru",
+      "files": {
+        "riders": "data/2026/2026-12-26/keirin-pickup-20261226.json",
+        "races": "data/2026/2026-12-26/keirin-pickup-races-20261226.json"
       }
     }
   ],
